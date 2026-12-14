@@ -1,1264 +1,12 @@
 {
- "generated": "2026-12-13T06:35+01:00",
+ "generated": "2026-12-14T06:17+01:00",
  "source": [
   "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv_sincolor.xml.gz",
   "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiaiptv.xml",
   "https://www.tdtchannels.com/epg/TV.xml.gz"
  ],
  "days": {
-  "2026-12-12": [
-   {
-    "time": "00:35",
-    "channel": "DMAX",
-    "title": "Catwoman",
-    "originalTitle": "Catwoman",
-    "year": 2004,
-    "duration": "104 min",
-    "genre": "Acción",
-    "director": "Pitof",
-    "cast": [
-     "Halle Berry",
-     "Benjamin Bratt",
-     "Sharon Stone",
-     "Lambert Wilson"
-    ],
-    "criticScore": 2.7,
-    "audienceScore": 4.6,
-    "synopsis": "Patience Philips es una tímida e insegura mujer que malgasta su inmenso talento artístico trabajando como diseñadora gráfica para la gigantesca compañía de cosméticos Hedare Beauty, dirigida por el despótico George Hedare y su esposa Laurel, una supermodelo en el declive de su carrera.",
-    "poster": "https://image.tmdb.org/t/p/w500/xnFhH64UXDyk62VZFuq7O88JoRT.jpg"
-   },
-   {
-    "time": "01:00",
-    "channel": "Trece",
-    "title": "El grito silencioso. El caso Roe v. Wade",
-    "originalTitle": "Roe v. Wade",
-    "year": 2021,
-    "duration": "112 min",
-    "genre": "Drama",
-    "director": "Nick Loeb, Cathy Allyn",
-    "cast": [
-     "Jon Voight",
-     "Nick Loeb",
-     "Robert Davi",
-     "Stacey Dash"
-    ],
-    "criticScore": 1.7,
-    "audienceScore": null,
-    "synopsis": "Drama político basado en hechos reales que expone su versión sobre el histórico fallo de la Corte Suprema a favor del derecho al aborto de 1973. Como si se tratase de una crónica periodística, la cinta expone la batalla nacional entre el Dr. Bernard Nathanson y la Dra. Mildred Jefferson por el derecho (o no) de las mujeres al aborto. Las dos partes se abrirán camino hacia una corte suprema dirigida por el juez conservador Warren Burger.",
-    "poster": "https://image.tmdb.org/t/p/w500/c1JCngDC9gsk9uIYVk0y0f6vah5.jpg"
-   },
-   {
-    "time": "01:06",
-    "channel": "Bom Cine",
-    "title": "Carga maldita",
-    "originalTitle": "Sorcerer",
-    "year": 1977,
-    "duration": "121 min",
-    "genre": "Suspense",
-    "director": "William Friedkin",
-    "cast": [
-     "Roy Scheider",
-     "Bruno Cremer",
-     "Francisco Rabal",
-     "Amidou"
-    ],
-    "criticScore": 6.8,
-    "audienceScore": 7.5,
-    "synopsis": "(Cine,Suspense,Aventuras,Drama) Un grupo de excluidos, de diferentes orígenes y nacionalidades, se ven obligados a viajar a Sudamérica para trabajar en una perforación petrolífera.",
-    "poster": "https://image.tmdb.org/t/p/w500/bQDI2LFEoNJWgmsQIaVvfV0jnOi.jpg"
-   },
-   {
-    "time": "03:04",
-    "channel": "Bom Cine",
-    "title": "Las salvajes en Puente San Gil",
-    "originalTitle": "Las salvajes en Puente San Gil",
-    "year": 1967,
-    "duration": "96 min",
-    "genre": "Drama",
-    "director": "Antoni Ribas",
-    "cast": [
-     "Adolfo Marsillach",
-     "Elena María Tejeiro",
-     "María Silva",
-     "Luis Marín"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Drama) Una compañía de revista quiere actuar a Puente San Gil, pero su mala fama hace que la gente del pueblo quiera suspender el espectáculo.\n· País: España\n· Dirección: Antoni Ribas.\n· Reparto: Adolfo Marsillach, Nuria Torray, María Silva, Rosanna Yanni, Elena María Tejeiro, Vicky Lagos, Luis Marín, Marisa Paredes, Valentín Tornos.\n· Música: Carmelo A. Bernaola.",
-    "poster": "https://image.tmdb.org/t/p/w500/rkxtauaCwaySkxzMFJhHRMOwgpl.jpg"
-   },
-   {
-    "time": "04:00",
-    "channel": "Trece",
-    "title": "Y después le llamaron el Magnífico",
-    "originalTitle": "E poi lo chiamarono il magnifico",
-    "year": 1972,
-    "duration": "123 min",
-    "genre": "Comedia",
-    "director": "Enzo Barboni",
-    "cast": [
-     "Terence Hill",
-     "Gregory Walcott",
-     "Yanti Somer",
-     "Dominic Barto"
-    ],
-    "criticScore": null,
-    "audienceScore": 6.6,
-    "synopsis": "Un joven inglés viaja desde Inglaterra hasta el Oeste americano, para cumplir así la última voluntad de su difunto padre de encontrarse con sus viejos amigos. Su refinamiento no es el más adecuado para andar por el Oeste y, nada más llegar, es asaltado en el desierto por tres bandidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/owfj4DpOuzd24JcS9h3Ph4fGJzv.jpg"
-   },
-   {
-    "time": "04:40",
-    "channel": "Bom Cine",
-    "title": "Dalí",
-    "originalTitle": "Dalí",
-    "year": 1991,
-    "duration": "106 min",
-    "genre": "Drama",
-    "director": "Antoni Ribas",
-    "cast": [
-     "Lorenzo Quinn",
-     "Sarah Douglas",
-     "Michael Catlin",
-     "Katherine Wallach"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Biográfico) Todavía desconocido en America, Dalí cuenta a un joven reportero la extraordinaria historia de su vida.\n· País: Bulgaria, España\n· Dirección: Antoni Ribas.\n· Reparto: Lorenzo Quinn, Sarah Douglas, Valentín Fernández-Tubau, Michael Catlin, Rosa Novell, Francisco Guijar, Katherine Wallach, Dimiter Guerasimof, Ognyan Uzunov.\n· Música: Antonio Sechi.",
-    "poster": "https://image.tmdb.org/t/p/w500/9hLk4XfdAldJ6FwL0BIZfoNEkIL.jpg"
-   },
-   {
-    "time": "06:36",
-    "channel": "Squirrel",
-    "title": "El viaje",
-    "originalTitle": "El viaje",
-    "year": 1992,
-    "duration": "90 min",
-    "genre": "Drama",
-    "director": "Fernando E. Solanas",
-    "cast": [
-     "Walter Quiroz",
-     "Soledad Alfaro",
-     "Ricardo Bartis",
-     "Christina Becerra"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "Dos eternos enemigos políticos, Ian Pisley, el devoto líder del Partido Unionista Democrático, y Martin McGuiness, un supuesto exdirigente del IRA, de quienes dependen las negociaciones de paz en Irlanda del Norte, comparten un inusual y tenso viaje en coche. Esta travesía despierta toda clase de estrambóticas situaciones y conversaciones fundamentales que podrían suponer un punto de inflexión en el curso de la historia.",
-    "poster": "https://image.tmdb.org/t/p/w500/m2Yqfvxjk1dyWS6VTHVFziQ6JuV.jpg"
-   },
-   {
-    "time": "06:37",
-    "channel": "Bom Cine",
-    "title": "Más extraño que el amor",
-    "originalTitle": "Más extraño que el amor",
-    "year": null,
-    "duration": "83 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Comedia,Romance) ¿Qué hay más extraño que la aparición de un gran agujero en el suelo del salón de Lucy Sherrington? El amor, por lo que parece.\n· País: Canadá\n· Dirección: Nick Wernham.\n· Reparto: Alison Brie, Justin Chatwin, Colin Hanks, Mark Forward, Christopher Cordell, Justin Bigelli, Lisa Berry, Robin Brûlé, Jonathan Potts, Terry Jones, Paul Fauteux..",
-    "poster": ""
-   },
-   {
-    "time": "06:59",
-    "channel": "Be Mad",
-    "title": "Batman vuelve",
-    "originalTitle": "Batman Returns",
-    "year": 1992,
-    "duration": "126 min",
-    "genre": "Acción",
-    "director": "Tim Burton",
-    "cast": [
-     "Michael Keaton",
-     "Danny DeVito",
-     "Michelle Pfeiffer",
-     "Christopher Walken"
-    ],
-    "criticScore": 6.8,
-    "audienceScore": 7.0,
-    "synopsis": "(Cine,Acción) Batman es el único que puede defender la ciudad del perverso plan del Pingüino contra la gran metrópolis. El Caballero Oscuro se encuentra con la letal Catwoman y no sabe si es una amiga felina o su rival.\n· País: Estados Unidos y Reino Unido\n· Dirección: Tim Burton.\n· Reparto: Michael Keaton, Danny DeVito, Michelle Pfeiffer, Christopher Walken, Michael Murphy, Pat Hingle, Michael Gough, John Strong, Jan Hooks, Rick Zumwalt, Vincent Schiavelli.\n· Guion: Bob Kane, Daniel Waters, Sam Hamm.\n· Música: Danny Elfman.\n· Producción: Tim Burton, Denise Di Novi.\n· Productora: PolyGram Filmed Entertainment, Warner Bros.",
-    "poster": "https://image.tmdb.org/t/p/w500/qbON1ExcSvU8HMKKEgLvMf3Gmmv.jpg"
-   },
-   {
-    "time": "08:03",
-    "channel": "Squirrel",
-    "title": "Furia oriental 2",
-    "originalTitle": "Furia oriental 2",
-    "year": null,
-    "duration": "117 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "Dos hermanos escapan a Taiwán para quedarse con su abuelo, que dirige una escuela de Kung-Fu. Allí, el maestro de una escuela japonesa pretende adueñarse de todas las escuelas.",
-    "poster": ""
-   },
-   {
-    "time": "09:00",
-    "channel": "Be Mad",
-    "title": "Batman Forever",
-    "originalTitle": "Batman Forever",
-    "year": 1995,
-    "duration": "121 min",
-    "genre": "Acción",
-    "director": "Joel Schumacher",
-    "cast": [
-     "Val Kilmer",
-     "Tommy Lee Jones",
-     "Jim Carrey",
-     "Nicole Kidman"
-    ],
-    "criticScore": 5.4,
-    "audienceScore": 5.5,
-    "synopsis": "(Cine,Acción) Jim Carrey interpreta a Enigma, un genio criminal, y Tommy Lee Jones a Dos Caras. Juntos, estas mentes criminales, representarán una amenaza que sólo Batman y Robin podrán parar.\n· País: Estados Unidos y Reino Unido\n· Dirección: Joel Schumacher.\n· Reparto: Val Kilmer, Tommy Lee Jones, Jim Carrey, Nicole Kidman, Chris O'Donnell, Michael Gough, Pat Hingle, Drew Barrymore.\n· Guion: Akiva Goldsman, Lee Batchler, Janet Scott Batchler.\n· Música: Elliot Goldenthal.\n· Producción: Tim Burton.\n· Productora: Warner Bros, PolyGram Filmed Entertainment.",
-    "poster": "https://image.tmdb.org/t/p/w500/wg6BN76E9iIEtiawMJnCecY0zgY.jpg"
-   },
-   {
-    "time": "09:20",
-    "channel": "Trece",
-    "title": "La isla de los corsarios",
-    "originalTitle": "Against All Flags",
-    "year": 1952,
-    "duration": "81 min",
-    "genre": "Drama",
-    "director": "George Sherman",
-    "cast": [
-     "Errol Flynn",
-     "Maureen O'Hara",
-     "Anthony Quinn",
-     "Alice Kelley"
-    ],
-    "criticScore": null,
-    "audienceScore": 6.0,
-    "synopsis": "(Cine,Aventuras) Año 1700. Errol Flynn es un capitán del ejército británico infiltrado entre los piratas del puerto de Madagascar, en una isla del Caribe, con la intención de destruir las defensas de los temibles bucaneros.\n· País: Estados Unidos\n· Dirección: George Sherman.\n· Reparto: Tudor Owen, James Fairfax, James Craven, Maurice Marsac, Lester Matthews, John Alderson, Phil Tully, Errol Flynn, Anthony Quinn, Maureen O'Hara, Mildred Natwick, Alice Kelley, Robert Warwick, Harry Cording.\n· Guion: Joseph Hoffman, Aeneas MacKenzie.\n· Productora: Universal International Pictures (UI), Howard Christie.",
-    "poster": "https://image.tmdb.org/t/p/w500/XTV85E2OuVS3LA2bTNBxNFgSI9.jpg"
-   },
-   {
-    "time": "10:00",
-    "channel": "Squirrel",
-    "title": "City Hunter",
-    "originalTitle": "シティーハンター",
-    "year": 2024,
-    "duration": "105 min",
-    "genre": "Acción",
-    "director": "佐藤祐市",
-    "cast": [
-     "鈴木亮平",
-     "森田望智",
-     "安藤政信",
-     "木村文乃"
-    ],
-    "criticScore": 5.9,
-    "audienceScore": 6.5,
-    "synopsis": "Ryu Saeba (Jackie Chan), un detective privado bastante mujeriego, ha sido contratado por un acaudalado hombre de negocios para que busque a su joven hija que se ha escapado. La pista de la chica conduce a Ryu hasta un crucero lleno de pasajeros ricos y mujeres atractivas. Sin embargo, un grupo de terroristas estadounidenses secuestra el barco y retiene a los pasajeros y la tripulación como rehenes, de forma que Ryu no sólo tiene que lidiar con la joven huida. Esta película es una versión con actores reales de un popular cómic japonés y serie de animación, transformada aquí en un vehículo para el lucimiento del héroe del cine de acción internacional Jackie Chan. Hay que destacar las logradas escenas de acción, en especial aquella en la que Jackie Chan y sus oponentes en primer plano imitan una pelea que se produce entre Bruce Lee y Kareem Abdul-Jabar en la película \"Juego con la muerte\", que se muestra en una pantalla de cine.",
-    "poster": "https://image.tmdb.org/t/p/w500/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg"
-   },
-   {
-    "time": "10:58",
-    "channel": "Bom Cine",
-    "title": "La sombra del delator",
-    "originalTitle": "The Whistle Blower",
-    "year": 1986,
-    "duration": "105 min",
-    "genre": "Acción",
-    "director": "Simon Langton",
-    "cast": [
-     "Michael Caine",
-     "James Fox",
-     "Nigel Havers",
-     "John Gielgud"
-    ],
-    "criticScore": 9.1,
-    "audienceScore": 5.8,
-    "synopsis": "(Cine,Drama,Suspense) Un veterano de guerra intenta investigar el asesinato de su hijo, que trabajaba como traductor ruso para el servicio de inteligencia británico.\n· País: Reino Unido\n· Dirección: Simon Langton.\n· Reparto: Michael Caine, James Fox, John Gielgud, Barry Foster, Nigel Havers, Felicity Dean, Gordon Jackson, David Langton, Kenneth Colley.\n· Música: John Scott.\n· Producción: Geoffrey Reeve.",
-    "poster": "https://image.tmdb.org/t/p/w500/yaMnvuKR1A2lNahqxHvJvHgIjjK.jpg"
-   },
-   {
-    "time": "11:04",
-    "channel": "Be Mad",
-    "title": "Batman y Robin",
-    "originalTitle": "Batman & Robin",
-    "year": 1997,
-    "duration": "125 min",
-    "genre": "Acción",
-    "director": "Joel Schumacher",
-    "cast": [
-     "George Clooney",
-     "Chris O'Donnell",
-     "Arnold Schwarzenegger",
-     "Uma Thurman"
-    ],
-    "criticScore": 2.9,
-    "audienceScore": 4.4,
-    "synopsis": "(Cine,Aventuras) Cuando el malvado Míster Frío se alía con la tóxica Hiedra Venenosa para congelar Gotham City y destruir a sus habitantes, el fin parece acercarse para los superhéroes Batman y Robin.\n· País: Estados Unidos y Reino Unido\n· Dirección: Joel Schumacher.\n· Reparto: George Clooney, Chris O'Donnell, Arnold Schwarzenegger, Uma Thurman, Vivica A. Fox, Elle Macpherson.\n· Guion: Akiva Goldsman.\n· Música: Elliot Goldenthal.\n· Producción: Peter MacGregor-Scott.\n· Productora: PolyGram Filmed Entertainment, Warner Bros.",
-    "poster": "https://image.tmdb.org/t/p/w500/gJAvyXHdIjeKHS07Dlim7LETBEK.jpg"
-   },
-   {
-    "time": "11:46",
-    "channel": "Squirrel",
-    "title": "El super chef",
-    "originalTitle": "一個好人",
-    "year": 1997,
-    "duration": "95 min",
-    "genre": "Crimen",
-    "director": "洪金寶",
-    "cast": [
-     "Jackie Chan",
-     "Richard Norton",
-     "李亭頤",
-     "Karen McLymont"
-    ],
-    "criticScore": 5.2,
-    "audienceScore": 6.6,
-    "synopsis": "Jackie, un famoso chef de televisión, se ve perseguido por una banda de despiadados traficantes de droga que piensan que tiene una cinta de vídeo que podría hacer que acabasen con sus huesos en la cárcel. Para empeorar las cosas aún más, los peores enemigos de los traficantes, una banda de moteros llamados los Demons, también desean la cinta, y han secuestrado a la novia de Jackie para poder hacerse con ella.",
-    "poster": "https://image.tmdb.org/t/p/w500/4ltSVEf2pRpZv1T4HmoGD2HCPr.jpg"
-   },
-   {
-    "time": "12:43",
-    "channel": "Bom Cine",
-    "title": "Ike: desembarco en Normandía",
-    "originalTitle": "Ike: Countdown to D-Day",
-    "year": 2004,
-    "duration": "120 min",
-    "genre": "Drama",
-    "director": "Robert Harmon",
-    "cast": [
-     "Tom Selleck",
-     "James Remar",
-     "Timothy Bottoms",
-     "Gerald McRaney"
-    ],
-    "criticScore": null,
-    "audienceScore": 6.5,
-    "synopsis": "(Cine,Acción,Drama,Western) El Supremo Comandante Aliado el general Dwight D. Eisenhower se enfrenta a las presiones militares y políticas, que planea la táctica, la estrategia y la logística requeridas para la campaña de invadir Normandía durante la Segunda Guerra Mundial.\n· País: Estados Unidos\n· Dirección: Robert Harmon.\n· Reparto: Tom Selleck, James Remar, Timothy Bottoms, Gerald McRaney, Ian Mune, John Bach, Nick Blake, George Shevtsov, Bruce Phillips.\n· Música: Jeff Beal.\n· Producción: Dennis A. Brown.",
-    "poster": "https://image.tmdb.org/t/p/w500/sL0cepPTDPadZ8n9n2rWZ9PtfGI.jpg"
-   },
-   {
-    "time": "13:05",
-    "channel": "Squirrel",
-    "title": "Chinese Zodiac: La armadura de Dios",
-    "originalTitle": "十二生肖",
-    "year": 2012,
-    "duration": "123 min",
-    "genre": "Acción",
-    "director": "Jackie Chan",
-    "cast": [
-     "Jackie Chan",
-     "姚星彤",
-     "권상우",
-     "Zhang Lanxin"
-    ],
-    "criticScore": 2.9,
-    "audienceScore": 6.2,
-    "synopsis": "Un cazador de tesoros y su equipo corren contrarreloj para encontrar los bustos de bronce de 12 animales del zodiaco chino antes de que el líder de una despiadada corporación los destruya.",
-    "poster": "https://image.tmdb.org/t/p/w500/hbjIccIjA4XpiOBtDdtoYAen062.jpg"
-   },
-   {
-    "time": "13:10",
-    "channel": "Trece",
-    "title": "Río Apache",
-    "originalTitle": "The Stand at Apache River",
-    "year": 1953,
-    "duration": "80 min",
-    "genre": "Western",
-    "director": "Lee Sholem",
-    "cast": [
-     "Stephen McNally",
-     "Julie Adams",
-     "Hugh Marlowe",
-     "Jaclynne Greene"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Oeste) Durante un viaje en diligencia ocho pasajeros se quedan tirados mientras guerreros apaches sitian un puesto comercial.\n· País: Estados Unidos\n· Dirección: Lee Sholem.\n· Reparto: Jack Kelly, Stephen McNally, Hugh O'Brian, Hugh Marlowe, Julie Adams, Jaclynne Greene.\n· Guion: Arthur A Ross.\n· Música: Frank Skinner.\n· Producción: William Alland.\n· Productora: William Alland, Universal International Pictures (UI).",
-    "poster": "https://image.tmdb.org/t/p/w500/pk2fA5Ek1zas2aeccIWwE3kmYNZ.jpg"
-   },
-   {
-    "time": "13:13",
-    "channel": "Be Mad",
-    "title": "Batman Begins",
-    "originalTitle": "Batman Begins",
-    "year": 2005,
-    "duration": "140 min",
-    "genre": "Drama",
-    "director": "Christopher Nolan",
-    "cast": [
-     "Christian Bale",
-     "Michael Caine",
-     "Liam Neeson",
-     "Katie Holmes"
-    ],
-    "criticScore": 7.0,
-    "audienceScore": 7.7,
-    "synopsis": "(Cine,Aventuras) De joven, Bruce Wayne vive con horror cómo sus padres millonarios son tiroteados delante de él, un trauma que arrastra y que le hace obsesionarse con la venganza. Pero el destino le arrebata cruelmente la oportunidad de vengar la muerte de sus padres.\n· País: Estados Unidos y Reino Unido\n· Dirección: Christopher Nolan.\n· Reparto: Christian Bale, Michael Caine, Liam Neeson, Katie Holmes, Morgan Freeman, Gary Oldman, Tom Wilkinson, Cillian Murphy, Ken Watanabe.\n· Guion: Christopher Nolan, David S. Goyer.\n· Música: James Newton Howard, Hans Zimmer.\n· Producción: Charles Roven, Emma Thomas, Larry J. Franco.\n· Productora: Warner Bros. Pictures, Patalex Productions, Syncopy, DC Comics.",
-    "poster": "https://image.tmdb.org/t/p/w500/6yMWU1vWkOBbNRIwOxhetd2aHhO.jpg"
-   },
-   {
-    "time": "14:21",
-    "channel": "Bom Cine",
-    "title": "El último superviviente",
-    "originalTitle": "Last Man Down",
-    "year": 2021,
-    "duration": "87 min",
-    "genre": "Acción",
-    "director": "Fansu Njie",
-    "cast": [
-     "Daniel Stisen",
-     "Olga Kent",
-     "Daniel Nehme",
-     "Stanislav Yanevski"
-    ],
-    "criticScore": null,
-    "audienceScore": 6.1,
-    "synopsis": "(Cine,Drama,Otros) DESCRIPTORES: Violencia, Miedo o angustia, Drogas y sustancias tóxicas, Lenguaje.\n· País: Estados Unidos\n· Dirección: Richard Goldstone, John Monks Jr., John Monks Jr.\n· Reparto: Jeffrey Hunter, Marshall Thompson, Barbara Perez, Ronald Remy, Paul Edwards Jr., Rolf Bayer, Vicente Liwanag, Ronald Remi, Paul Edwards Jr.",
-    "poster": "https://image.tmdb.org/t/p/w500/bWifGZF9fkJ83zOVHPGaN4ZL2pQ.jpg"
-   },
-   {
-    "time": "14:40",
-    "channel": "Trece",
-    "title": "Sin identidad",
-    "originalTitle": "Unknown",
-    "year": 2011,
-    "duration": "113 min",
-    "genre": "Acción",
-    "director": "Jaume Collet Serra",
-    "cast": [
-     "Liam Neeson",
-     "Diane Kruger",
-     "January Jones",
-     "Aidan Quinn"
-    ],
-    "criticScore": 5.6,
-    "audienceScore": 6.7,
-    "synopsis": "(Cine,Thriller) Tras un accidente de coche en Berlín, el doctor Martin Harris recupera la consciencia para descubrir que su esposa no lo reconoce y otro hombre ha asumido su identidad.\n· País: Alemania, Estados Unidos, Francia y Reino Unido\n· Dirección: Jaume Collet-Serra.\n· Reparto: Liam Neeson, Diane Kruger, January Jones, Heike Hanold-Lynch, Aidan Quinn, Ricardo Dürner.\n· Guion: Stephen Cornwell, Oliver Butcher.\n· Música: John Ottman, Alexander Rudd.\n· Producción: Leonard Goldberg.\n· Productora: Dark Castle Entertainment, Ethan Erwin, Aaron Auch, Steve Richards, Peter McAleese, Sarah Meyer.",
-    "poster": "https://image.tmdb.org/t/p/w500/uEzoH65RjqPYBcpSFu4gLstNoo5.jpg"
-   },
-   {
-    "time": "14:56",
-    "channel": "Squirrel",
-    "title": "Superpoli de centro comercial",
-    "originalTitle": "Paul Blart: Mall Cop",
-    "year": 2009,
-    "duration": "91 min",
-    "genre": "Acción",
-    "director": "Steve Carr",
-    "cast": [
-     "Kevin James",
-     "Keir O'Donnell",
-     "Jayma Mays",
-     "Raini Rodriguez"
-    ],
-    "criticScore": 3.9,
-    "audienceScore": 5.4,
-    "synopsis": "Paul Blart (Kevin James) es un padre soltero que trata de ganarse la vida como oficial de seguridad en un centro comercial. A pesar de que nadie toma en serio su trabajo, Paul considera que está al frente de la seguridad del recinto. Cuando un atraco cierra las puertas del centro comercial, el oficial de seguridad tendrá que convertirse en un policía de verdad para poder salvar la situación.",
-    "poster": "https://image.tmdb.org/t/p/w500/cC7BSAlGAOZt5XWEU2kyw1VW7RJ.jpg"
-   },
-   {
-    "time": "15:35",
-    "channel": "Canal Sur",
-    "title": "La novia de Juan Lucero",
-    "originalTitle": "La novia de Juan Lucero",
-    "year": 1959,
-    "duration": "84 min",
-    "genre": "Cine",
-    "director": "Santos Alcocer",
-    "cast": [
-     "Juanita Reina",
-     "Angel Peralta",
-     "Rafael Bardem",
-     "Conchita Bautista"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Drama) Aunque nació pobre, Juan Lucero logró amasar una gran fortuna gracias a su amor por los caballos. Sin embargo, no conoció el amor hasta que María Angustias, una muchacha de familia rica venida a menos, apareció en su vida.\n· País: España\n· Dirección: Santos Alcocer.\n· Reparto: Conchita Bautista, Tirma Yuma, Lola del Pino, Tilma Galy, Félix Atalaya, Juanita Reina, Rafael Bardem, Mario Morales, Josefina Serratosa, Ángel Peralta.\n· Guion: Santos Alcocer, Félix Atalaya, Manuel Atalaya.\n· Producción: Santos Alcocer.\n· Productora: Santos Alcocer P.C, P. C. Santos Alcocer.",
-    "poster": "https://image.tmdb.org/t/p/w500/vPT8VcpVuCtd0PLFLp58PV2BPFq.jpg"
-   },
-   {
-    "time": "15:38",
-    "channel": "Cuatro",
-    "title": "El corredor del laberinto",
-    "originalTitle": "The Maze Runner",
-    "year": 2014,
-    "duration": "113 min",
-    "genre": "Acción",
-    "director": "Wes Ball",
-    "cast": [
-     "Dylan O'Brien",
-     "Kaya Scodelario",
-     "Thomas Brodie-Sangster",
-     "Ki Hong Lee"
-    ],
-    "criticScore": 5.7,
-    "audienceScore": 7.2,
-    "synopsis": "(Cine,Ciencia ficción) Año 2024. Thomas se despierta en un ascensor, moviéndose lentamente hacia arriba. Cuando se detiene y las puertas se abren se encuentra entre una colonia de chicos que le dan la bienvenida a El Claro, un gran espacio abierto rodeado por enormes muros.\n· País: Estados Unidos y Reino Unido\n· Dirección: Wes Ball.\n· Reparto: Dylan O'Brien, Aml Ameen, Ki Hong Lee, Blake Cooper, Thomas Brodie-Sangster, Will Poulter, Dexter Darden, Kaya Scodelario.\n· Guion: Noah Oppenheim, Grant Pierce Myers, T.S Nowlin.\n· Música: John Paesano.\n· Producción: Marty Bowen, Wyck Godfrey, Ellen Goldsmith-Vein, Lee Stollman.\n· Productora: Twentieth Century Fox, Gotham Group.",
-    "poster": "https://image.tmdb.org/t/p/w500/egKi4jZKKVZzR8NaaNjEwMpEgHs.jpg"
-   },
-   {
-    "time": "15:40",
-    "channel": "Be Mad",
-    "title": "Superdetective en Hollywood",
-    "originalTitle": "Beverly Hills Cop",
-    "year": 1984,
-    "duration": "105 min",
-    "genre": "Comedia",
-    "director": "Martin Brest",
-    "cast": [
-     "Eddie Murphy",
-     "Judge Reinhold",
-     "John Ashton",
-     "Lisa Eilbacher"
-    ],
-    "criticScore": 6.6,
-    "audienceScore": 7.2,
-    "synopsis": "(Cine,Comedia) Después del asesinato de su amigo de la infancia en Detroit, el rebelde detective Axel Foley atraviesa el país para encontrar al asesino en Beverly Hills.\n· País: Estados Unidos\n· Dirección: Martin Brest.\n· Reparto: Eddie Murphy, Judge Reinhold, John Ashton, Lisa Eilbacher.\n· Guion: Daniel Petrie Jr., Danilo Bach.\n· Música: Harold Faltermeyer.\n· Producción: Jerry Bruckheimer, Don Simpson.\n· Productora: Paramount Pictures.",
-    "poster": "https://image.tmdb.org/t/p/w500/q8RtQuLStydGdJmHR4p8jNVssbv.jpg"
-   },
-   {
-    "time": "15:40",
-    "channel": "Neox",
-    "title": "Noche en el museo · Noche en el Museo",
-    "originalTitle": "Noche en el museo · Noche en el Museo",
-    "year": null,
-    "duration": "125 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Aventuras) Ben Stiller interpreta al nuevo vigilante nocturno del Museo de Historia Natural, que descubre que cuando los visitantes se van, empieza de verdad la aventura, pues las piezas del museo cobran vida.\n· País: Estados Unidos y Reino Unido\n· Reparto: Ben Stiller.",
-    "poster": ""
-   },
-   {
-    "time": "15:56",
-    "channel": "La 1",
-    "title": "Un reino unido",
-    "originalTitle": "A United Kingdom",
-    "year": 2016,
-    "duration": "105 min",
-    "genre": "Drama",
-    "director": "Amma Asante",
-    "cast": [
-     "David Oyelowo",
-     "Rosamund Pike",
-     "Tom Felton",
-     "Jack Davenport"
-    ],
-    "criticScore": 6.5,
-    "audienceScore": 6.6,
-    "synopsis": "(Cine,Drama) En 1947, el príncipe Seretse Khama de Botsuana conoce a Ruth, una oficinista londinense blanca. La atracción es inmediata.\n· País: Estados Unidos, Francia, Reino Unido y República Checa\n· Dirección: Amma Asante.\n· Reparto: David Oyelowo, Nicholas Rowe, Rosamund Pike, Jack Davenport, Wesley Lloyd, Tom Felton.\n· Guion: Guy Hibbert.\n· Música: Patrick Doyle.\n· Producción: David Oyelowo, Brunson Green, Charlie Mason, Peter Heslop, Rick McCallum, Justin Moore-Lewy.\n· Productora: Pathé, BBC Films, Ingenious Media, British Film Institute (BFI), Yoruba Saxon Productions, Harbinger Pictures.",
-    "poster": "https://image.tmdb.org/t/p/w500/9CTd4NytV4gLXhIkba8kKUZovOn.jpg"
-   },
-   {
-    "time": "16:00",
-    "channel": "Antena 3",
-    "title": "La mirada tras el espejo",
-    "originalTitle": "Hiding from My Husband",
-    "year": 2023,
-    "duration": "87 min",
-    "genre": "Película de TV",
-    "director": "John Murlowski",
-    "cast": [
-     "Mike Markoff",
-     "Kayla Fields",
-     "Ian Michaels",
-     "Sam Schweikert"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Thriller) Huyendo de su marido, Jess toma a su hijo Noah y encuentra refugio en la casa de su hermana en Los Ángeles. Sin embargo, una paranoica Jess sigue pensando que ve a Peter siguiéndola a todas partes.\n· País: Estados Unidos\n· Dirección: John Murlowski.\n· Reparto: Kayla Fields, Perry Laylon Ojeda, Mike Markoff, Tanner Hake, Betsy Stewart, Sam Schweikert, Kristina Goldberg, Seth Adam Braverman, Olivia Buckle, Anne Patterson.\n· Guion: Stephen Laughton.\n· Productora: Reel One Entertainment, Maple Island Films, Jennifer Phillips.",
-    "poster": "https://image.tmdb.org/t/p/w500/i5XuhPM6WKu0gZHdqS6GpmYAZH7.jpg"
-   },
-   {
-    "time": "16:21",
-    "channel": "Bom Cine",
-    "title": "Su excelencia el embajador",
-    "originalTitle": "The Ugly American",
-    "year": 1963,
-    "duration": "115 min",
-    "genre": "Suspense",
-    "director": "George Englund",
-    "cast": [
-     "Marlon Brando",
-     "岡田英次",
-     "Sandra Church",
-     "Pat Hingle"
-    ],
-    "criticScore": 6.7,
-    "audienceScore": null,
-    "synopsis": "(Cine,Drama,Aventuras) Un prometedor político es enviado como embajador a un país asiático regido por los comunistas. Un casi desconocido trabajo de Marlon Brando.\n· País: Estados Unidos\n· Dirección: George Englund.\n· Reparto: Marlon Brando, Pat Hingle, Eiji Okada, Cassandra Church, Jocelyn Brando, Arthur Hill, Sandra Church, Kukrit Pramoj, Judson Pratt.",
-    "poster": "https://image.tmdb.org/t/p/w500/pbosN5t0zBZs1MPK12dxd7HZGbJ.jpg"
-   },
-   {
-    "time": "16:30",
-    "channel": "Squirrel",
-    "title": "El clan de los rompehuesos",
-    "originalTitle": "The Longest Yard",
-    "year": 2005,
-    "duration": "113 min",
-    "genre": "Drama",
-    "director": "Peter Segal",
-    "cast": [
-     "Adam Sandler",
-     "Chris Rock",
-     "Burt Reynolds",
-     "Nelly"
-    ],
-    "criticScore": 4.8,
-    "audienceScore": 6.7,
-    "synopsis": "Paul Crewe, un jugador de la Liga Nacional de Fútbol Americano en libertad condicional por amañar el resultado de un partido, es enviado a prisión por conducir a toda velocidad en estado ebrio. Una vez en la cárcel, el alcaide le presiona para que convierta a un grupo de presos en un equipo.",
-    "poster": "https://image.tmdb.org/t/p/w500/jl6bUYM5HBTMyckxeJKA2x0UQjS.jpg"
-   },
-   {
-    "time": "17:00",
-    "channel": "Trece",
-    "title": "Enfrentados",
-    "originalTitle": "Seraphim Falls",
-    "year": 2007,
-    "duration": "115 min",
-    "genre": "Western",
-    "director": "David Von Ancken",
-    "cast": [
-     "Liam Neeson",
-     "Pierce Brosnan",
-     "Michael Wincott",
-     "Xander Berkeley"
-    ],
-    "criticScore": 6.2,
-    "audienceScore": 6.4,
-    "synopsis": "(Cine,Oeste) Cinco años después de acabar la Guerra Civil Norteamericana, un oficial confederado, el coronel Morsman Carver, contrata a varios hombres para que le ayuden a seguir la pista en las montañas rocosas y dar caza a Gideon , del que ha jurado vengarse.\n· País: Estados Unidos\n· Dirección: David Von Ancken.\n· Reparto: Pierce Brosnan, Liam Neeson, Michael Wincott, Anjelica Huston, Wes Studi, Ed Lauter, Xander Berkeley, Robert Baker, John Robinson, Tom Noonan, Jimmi Simpson, Argos Maccallum, Janelle Sperow.\n· Guion: David Von Ancken, Abby Everett Jaques.\n· Música: Harry Gregson-Williams.\n· Producción: Bruce Davey, David Flynn.\n· Productora: Icon Productions.",
-    "poster": "https://image.tmdb.org/t/p/w500/1YZGTe73h49lcOU34oZpm1JOnRM.jpg"
-   },
-   {
-    "time": "17:20",
-    "channel": "Be Mad",
-    "title": "Superdetective en Hollywood II",
-    "originalTitle": "Beverly Hills Cop II",
-    "year": 1987,
-    "duration": "102 min",
-    "genre": "Acción",
-    "director": "Tony Scott",
-    "cast": [
-     "Eddie Murphy",
-     "Judge Reinhold",
-     "John Ashton",
-     "Jürgen Prochnow"
-    ],
-    "criticScore": 4.6,
-    "audienceScore": 6.5,
-    "synopsis": "(Cine,Comedia) Axel Foley, detective de Detroit, regresa a Los Ángeles para ayudar a resolver una serie de robos que han cometido unos gamberros con chaqueta de cuero.\n· País: Estados Unidos\n· Dirección: Tony Scott.\n· Reparto: Eddie Murphy, Judge Reinhold, Jürgen Prochnow, Ronny Cox, Dean Stockwell, Brigitte Nielsen, John Ashton, Allen Garfiled.\n· Guion: Larry Ferguson, Warren Skaaren.\n· Música: Keith Forsey, Harold Faltermeyer.\n· Producción: Don Simpson, Jerry Bruckheimer.\n· Productora: Eddie Murphy Productions, Paramount Pictures.",
-    "poster": "https://image.tmdb.org/t/p/w500/19fU9cD8nBp3riUgKZi6nLSMO88.jpg"
-   },
-   {
-    "time": "17:40",
-    "channel": "La 1",
-    "title": "Solo la verdad (Saint Judy)",
-    "originalTitle": "Solo la verdad (Saint Judy)",
-    "year": null,
-    "duration": "102 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Drama) La historia real de la abogada de inmigración Judy Wood (Michelle Monaghan), que se dedicó en cuerpo y alma a cambiar la ley de derecho de asilo que permitió salvar la vida de muchas mujeres.\n· País: Estados Unidos\n· Dirección: Sean Hanish.\n· Reparto: Michelle Monaghan, Leem Lubany, Common, Peter Krause, Alfred Molina, Alfre Woodward.\n· Guion: Dmitry Portnoy.\n· Música: James T. Sale.\n· Producción: Sean Hanish, Paul Jaconi-Biery.\n· Productora: Cannonball Productions.",
-    "poster": ""
-   },
-   {
-    "time": "17:40",
-    "channel": "La 1",
-    "title": "Solo la verdad",
-    "originalTitle": "Saint Judy",
-    "year": 2018,
-    "duration": "106 min",
-    "genre": "Drama",
-    "director": "Sean Hanish",
-    "cast": [
-     "Michelle Monaghan",
-     "Leem Lubany",
-     "Common",
-     "Alfred Molina"
-    ],
-    "criticScore": 5.1,
-    "audienceScore": 6.9,
-    "synopsis": "La historia real de la abogada de inmigración Judy Wood (Michelle Monaghan), que se dedicó en cuerpo y alma a cambiar la ley de derecho de asilo que permitió salvar la vida de muchas mujeres.",
-    "poster": "https://image.tmdb.org/t/p/w500/pYVEQixnyWCjL1sBnyEPsIDatnE.jpg"
-   },
-   {
-    "time": "17:45",
-    "channel": "Cuatro",
-    "title": "El corredor del laberinto: Las pruebas",
-    "originalTitle": "Maze Runner: The Scorch Trials",
-    "year": 2015,
-    "duration": "132 min",
-    "genre": "Ciencia ficción",
-    "director": "Wes Ball",
-    "cast": [
-     "Dylan O'Brien",
-     "Kaya Scodelario",
-     "Thomas Brodie-Sangster",
-     "Giancarlo Esposito"
-    ],
-    "criticScore": 4.3,
-    "audienceScore": 6.7,
-    "synopsis": "(Cine,Ciencia ficción) Tras escapar de El laberinto, Thomas y sus compañeros llegan a un recinto que está siendo atacado por los 'raros' (humanos infectados). Allí los recibe el director del lugar, quien les anuncia que es un refugio en el que estarán a salvo de CRUEL.\n· País: Estados Unidos\n· Dirección: Wes Ball.\n· Reparto: Dylan O'Brien, Kaya Scodelario, Ki Hong Lee, Thomas Brodie-Sangster, Alexander Flores, Jacob Lofland, Patricia Clarkson, Aidan Gillen.\n· Guion: T.S Nowlin.\n· Música: John Paesano.\n· Producción: Marty Bowen, Wyck Godfrey, Ellen Goldsmith-Vein, Joe Hartwick Jr., Lee Stollman.\n· Productora: Gotham Group, TSG Entertainment, Temple Hill Entertainment.",
-    "poster": "https://image.tmdb.org/t/p/w500/43K7XwlFzO5PGdNMFY5s36jXdWo.jpg"
-   },
-   {
-    "time": "17:45",
-    "channel": "Neox",
-    "title": "Noche en el museo 2",
-    "originalTitle": "Night at the Museum: Battle of the Smithsonian",
-    "year": 2009,
-    "duration": "105 min",
-    "genre": "Aventura",
-    "director": "Shawn Levy",
-    "cast": [
-     "Ben Stiller",
-     "Amy Adams",
-     "Owen Wilson",
-     "Hank Azaria"
-    ],
-    "criticScore": 4.2,
-    "audienceScore": 6.2,
-    "synopsis": "(Cine,Aventuras) El guardia de seguridad nocturno Larry Daley se ve obligado a decir adiós a todos sus amigos cuando los responsables del Museo de Ciencias Naturales de Nueva York deciden hacerlo más 'interactivo', sustituyendo todas las figuras por hologramas.\n· País: Canadá y Estados Unidos\n· Dirección: Shawn Levy.\n· Reparto: Ben Stiller, Amy Adams, Owen Wilson, Matty Finochio, Hank Azaria, Christopher Guest.\n· Guion: Kathryn Hahn, Robert Ben Garant, Thomas Lennon.\n· Música: Alan Silvestri.\n· Producción: Shawn Levy, Chris Columbus, Michael Barnathan.\n· Productora: Twentieth Century-Fox Film Corporation, 1492 Pictures, Museum Canada Productions, 21 Laps Entertainment, Twentieth Century Fox.",
-    "poster": "https://image.tmdb.org/t/p/w500/x34vN3zHtKevAzr4APPkqxbLJTu.jpg"
-   },
-   {
-    "time": "17:50",
-    "channel": "Antena 3",
-    "title": "El hombre al que condené",
-    "originalTitle": "El hombre al que condené",
-    "year": null,
-    "duration": "190 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine para televisión,Cine TV drama) Inés, una enfermera de 40 años, es miembro del jurado en un juicio penal que debe condenar a un hombre con un pasado violento. Tras el veredicto, a Inés la asaltan las dudas.\n· País: Francia\n· Dirección: Laure de Butler.\n· Reparto: François-Dominique Blin, Stanley Weber, Ophélia Kolb, Frédéric Diefenthal, Alexandra Roth, Robinson Stévenin, Raphaël Ferret.\n· Productora: Salto, SND Films.",
-    "poster": ""
-   },
-   {
-    "time": "17:58",
-    "channel": "La 2",
-    "title": "El alegre divorciado",
-    "originalTitle": "El alegre divorciado",
-    "year": 1976,
-    "duration": "98 min",
-    "genre": "Comedia",
-    "director": "Pedro Lazaga Sabater",
-    "cast": [
-     "Paco Martínez Soria",
-     "Florinda Chico",
-     "Norma Lazareno",
-     "Fernando Luján"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Comedia) Joven se casa con heredera y presencia en México los intentos de su padre por divorciarse de su madre.\n· País: España y México\n· Dirección: Pedro Lazaga.\n· Reparto: Paco Martínez Soria, Florinda Chico, Norma Lazareno, José Ángel Espinosa 'Ferrusquilla', Fernando Luján.\n· Guion: Vicente Coello, Alfonso Paso, Mariano Ozores.\n· Música: Antón García Abril.\n· Productora: Estudios Roma S.A..",
-    "poster": "https://image.tmdb.org/t/p/w500/aImTFv81XCBfFgloB0vBWPKtIbt.jpg"
-   },
-   {
-    "time": "18:05",
-    "channel": "Canal Sur",
-    "title": "4 Bodas y pico",
-    "originalTitle": "4 Bodas y pico",
-    "year": null,
-    "duration": "85 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Comedia) Les quatre filles del senyor José es volen casar. El pare es nega perquè és superior a les seves forces, ja que tants casaments podrien suposar la seva ruïna.\n· País: España\n· Dirección: Feliciano Catalán.\n· Reparto: Soledad Miranda, Luana Alcañiz, Tota Alba, Antonio Garisa, Torrebruno, Gracita Morales, Mary Begoña, María Granada, José Luis Lizalde, Luis Álvarez, Antonio Casal.\n· Guion: H. S. Valdés, Feliciano Catalán, Antonio Guzmán Merino.\n· Música: Gregorio García Segura.\n· Productora: Cooperativa Acta, Esther Cruz.",
-    "poster": ""
-   },
-   {
-    "time": "18:24",
-    "channel": "Squirrel",
-    "title": "After Earth",
-    "originalTitle": "After Earth",
-    "year": 2013,
-    "duration": "100 min",
-    "genre": "Ciencia ficción",
-    "director": "M. Night Shyamalan",
-    "cast": [
-     "Jaden Smith",
-     "Will Smith",
-     "Sophie Okonedo",
-     "Zoë Kravitz"
-    ],
-    "criticScore": 3.3,
-    "audienceScore": 5.2,
-    "synopsis": "Un aterrizaje de emergencia deja al joven Kitai Raige y a su padre Cypher atrapados en el planeta Tierra, 1.000 años después de que una serie de catastróficos eventos obligaran a la Humanidad a escapar de ella. Con Cypher herido de gravedad, Kitai deberá embarcarse en un peligroso viaje que le permita enviar una señal de socorro, enfrentándose a un territorio desconocido, a las nuevas especies de animales que ahora gobiernan el planeta y a una feroz criatura alienígena que se escapó durante el accidente. Padre e hijo tendrán que aprender a trabajar juntos y a confiar el uno en el otro si quieren tener alguna oportunidad de regresar a casa.",
-    "poster": "https://image.tmdb.org/t/p/w500/e6hhVCaCYkrYy6ji8SqtqAfV2xz.jpg"
-   },
-   {
-    "time": "18:28",
-    "channel": "Bom Cine",
-    "title": "Dos colgados en Chicago",
-    "originalTitle": "Dos colgados en Chicago",
-    "year": null,
-    "duration": "86 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Comedia,Fantasía,Aventuras) Thibault, un noble medieval francés y su prometida sufren un terrible contratiempo el mismo día de su boda. Desesperado y afligido, Thibault implora a un brujo que le administre la poción que permite viajar en el tiempo.\n· País: Francia, Estados Unidos\n· Dirección: Jean-Marie Poiré.\n· Reparto: Jean Reno, Christian Clavier, Christina Applegate, Matt Ross, Tara Reid, Bridgette Wilson-Sampras, John Aylward, George Plimpton, Malcolm McDowell, Sarah Badel, Malcolm MacDowel, Bridgette Wilson.\n· Música: John Powell.\n· Producción: Patrice Ledoux, Ricardo Mestres.",
-    "poster": ""
-   },
-   {
-    "time": "18:50",
-    "channel": "Trece",
-    "title": "Catch the Bullet",
-    "originalTitle": "Catch the Bullet",
-    "year": 2021,
-    "duration": "89 min",
-    "genre": "Western",
-    "director": "Michael Feifer",
-    "cast": [
-     "Jay Pickett",
-     "Peter Facinelli",
-     "Tom Skerritt",
-     "Mason McNulty"
-    ],
-    "criticScore": null,
-    "audienceScore": 5.6,
-    "synopsis": "(Cine,Oeste) El despiadado oficial Britt MacMasters regresa a casa y descubre que su hijo Chad ha sido secuestrado por la banda de forajidos de Jed Blake.\n· País: Estados Unidos\n· Dirección: Michael Feifer.\n· Reparto: Jay Pickett, Gattlin Griffith, Mason McNulty, Cody Jones, Peter Sherayko, Callder Griffith, Kevin McNiven, Ardeshir Radpour.\n· Guion: Jerry Robbins.\n· Productora: Grindstone Entertainment Group, Milestone Pictues, Feifer Worldwide.",
-    "poster": "https://image.tmdb.org/t/p/w500/fnFdTwiPeYZZPkLKhusLOPJCwJI.jpg"
-   },
-   {
-    "time": "19:08",
-    "channel": "Be Mad",
-    "title": "Superdetective en Hollywood III",
-    "originalTitle": "Beverly Hills Cop III",
-    "year": 1994,
-    "duration": "105 min",
-    "genre": "Acción",
-    "director": "John Landis",
-    "cast": [
-     "Eddie Murphy",
-     "Judge Reinhold",
-     "Héctor Elizondo",
-     "Timothy Carhart"
-    ],
-    "criticScore": 1.6,
-    "audienceScore": 5.9,
-    "synopsis": "(Cine,Comedia) Axel Foley regresa a Beverly Hills con sus viejos amigos Billy Rosewood y Serge para perseguir a los malos del parque de atracciones WonderWorld.\n· País: Estados Unidos\n· Dirección: John Landis.\n· Reparto: Eddie Murphy, Stephen McHattie, Judge Reinhold, Timothy Carhart, Theresa Randle, Alan Young, Bronson Pinchot, Joey Travolta, Al Green, Tim Gilbert.\n· Guion: Steven E. De Souza, Daniel Petrie Jr., Danilo Bach.\n· Música: Nile Rodgers.\n· Producción: Robert Rehme, Mace Neufeld.\n· Productora: Paramount Pictures, Eddie Murphy Productions.",
-    "poster": "https://image.tmdb.org/t/p/w500/szhFPC5FXN6YHGMqWuqaGR7EKk8.jpg"
-   },
-   {
-    "time": "19:40",
-    "channel": "Neox",
-    "title": "Noche en el museo: El secreto del Faraón",
-    "originalTitle": "Night at the Museum: Secret of the Tomb",
-    "year": 2014,
-    "duration": "97 min",
-    "genre": "Aventura",
-    "director": "Shawn Levy",
-    "cast": [
-     "Ben Stiller",
-     "Robin Williams",
-     "Owen Wilson",
-     "Steve Coogan"
-    ],
-    "criticScore": 4.7,
-    "audienceScore": 6.2,
-    "synopsis": "(Cine,Aventuras) La tablilla que cada noche devuelve la vida a los 'huéspedes' del Museo Americano de Historia Natural ha empezado a deteriorarse, y la única forma de restaurarla parece estar en el Museo Británico.\n· País: Estados Unidos y Reino Unido\n· Dirección: Shawn Levy.\n· Reparto: Ben Stiller, Robin Williams, Owen Wilson, Rachael Harris, Matthew Harrison, Andrea Martin.\n· Guion: Kathryn Hahn, Thomas Lennon, David Guion, Michael Handelman.\n· Música: Alan Silvestri.\n· Producción: Shawn Levy, Chris Columbus, Mark Radcliffe.\n· Productora: Twentieth Century Fox, 21 Laps Entertainment, 1492 Pictures, TSG Entertainment, Mary McLaglen, Rand Geiger.",
-    "poster": "https://image.tmdb.org/t/p/w500/5ljVIkHGMhQGx7YQKZLKBFn7DfD.jpg"
-   },
-   {
-    "time": "19:54",
-    "channel": "Bom Cine",
-    "title": "Tiempos de gloria",
-    "originalTitle": "Glory",
-    "year": 1989,
-    "duration": "122 min",
-    "genre": "Drama",
-    "director": "Edward Zwick",
-    "cast": [
-     "Matthew Broderick",
-     "Denzel Washington",
-     "Cary Elwes",
-     "Morgan Freeman"
-    ],
-    "criticScore": 7.8,
-    "audienceScore": 7.5,
-    "synopsis": "(Cine,Acción,Biográfico) Durante la guerra de secesión americana, y por primera vez en EE. UU., se admitieron soldados de raza negra en el ejército. Esta película es la historia del primer batallón de estos soldados y de cómo lucharon y murieron por conseguir su libertad.\n· País: Estados Unidos\n· Dirección: Edward Zwick.\n· Reparto: Morgan Freeman, Matthew Broderick, Bob Gunton, Jay O. Sanders, Denzel Washington, Cary Elwes, JD Cullum, André Braugher, John Finn, Jihmi Kennedy, Donovan Leitch, Ronreaco Lee, Cliff De Young, Alan North, Christian Baskous, Donovan Leitch Jr..\n· Música: James Horner.\n· Producción: Freddie Fields, Kevin Jarre.",
-    "poster": "https://image.tmdb.org/t/p/w500/f2sKUHfBLTCUuGogGKUR7zqlk7D.jpg"
-   },
-   {
-    "time": "19:58",
-    "channel": "Squirrel",
-    "title": "Invasión a la Tierra: Batalla Los Ángeles",
-    "originalTitle": "Invasión a la Tierra: Batalla Los Ángeles",
-    "year": null,
-    "duration": "127 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "Durante años ha habido casos documentados de avistamientos de ovnis en todo el mundo. Pero en 2011, lo que hasta ese momento habían sido simples avistamientos se convierten en una terrible realidad cuando la Tierra es atacada por fuerzas desconocidas. Mientras el mundo es testigo de cómo caen las grandes ciudades, Los Ángeles se convierte en el último bastión de la humanidad en una batalla que nadie esperaba. Un sargento de la Marina y su división son los que tendrán que definir los límites frente a un enemigo como jamás se habían encontrado.",
-    "poster": ""
-   },
-   {
-    "time": "20:48",
-    "channel": "Be Mad",
-    "title": "Asalto al furgón blindado",
-    "originalTitle": "Empire State",
-    "year": 2013,
-    "duration": "94 min",
-    "genre": "Acción",
-    "director": "Dito Montiel",
-    "cast": [
-     "Liam Hemsworth",
-     "Dwayne Johnson",
-     "Emma Roberts",
-     "Nikki Reed"
-    ],
-    "criticScore": null,
-    "audienceScore": 5.4,
-    "synopsis": "(Cine,Acción) Dos amigos deciden robar un depósito de vehículos blindados para hacerse con el botín de sus vidas. Un policía se enfrasca en el caso y se empeña en encontrar a los responsables del mayor robo de un furgón blindado de la historia de Estados Unidos.\n· País: Estados Unidos\n· Dirección: Dito Montiel.\n· Reparto: Liam Hemsworth, Michael Angarano, James Ransone, Dwayne Johnson, Roger Guenveur Smith, Rob Boltin.\n· Guion: Adam Mazer.\n· Música: David Wittman.\n· Producción: George Furla, Randall Emmett, Mark Stewart, Stepan Martirosyan, Sandy Kyrkostas.\n· Productora: Grindstone Entertainment Group, Emmett/Furla Films, Kevin Robl, Jason Gandhi, Corey Large, Brett Granstaff.",
-    "poster": "https://image.tmdb.org/t/p/w500/rLHh1581RAMkNbJ1IIyeFbRQ8Rk.jpg"
-   },
-   {
-    "time": "21:00",
-    "channel": "Trece",
-    "title": "Territorio hostil",
-    "originalTitle": "Hostile Territory",
-    "year": 2022,
-    "duration": "94 min",
-    "genre": "Western",
-    "director": "Brian Presley",
-    "cast": [
-     "Brian Presley",
-     "Matt McCoy",
-     "Brad Leland",
-     "Brea Bee"
-    ],
-    "criticScore": null,
-    "audienceScore": 6.9,
-    "synopsis": "(Cine,Drama) En los Estados Unidos posteriores a la guerra civil, cuando se presume que un soldado de la Unión está muerto, sus hijos son enviados por error en el tren de los huérfanos.\n· País: Estados Unidos\n· Dirección: Brian Presley.\n· Reparto: Matt McCoy, Lew Temple, Brad Leland, Craig Tate, Tom Dragt.\n· Guion: Brian Presley.\n· Productora: P12 Films, Buffalo 8 Productions, Rebel Road Entertainment.",
-    "poster": "https://image.tmdb.org/t/p/w500/1N8MewUU5eumjdD99YuOYQq434y.jpg"
-   },
-   {
-    "time": "21:25",
-    "channel": "Neox",
-    "title": "Wonder",
-    "originalTitle": "Wonder",
-    "year": 2017,
-    "duration": "120 min",
-    "genre": "Familia",
-    "director": "Stephen Chbosky",
-    "cast": [
-     "Jacob Tremblay",
-     "Julia Roberts",
-     "Owen Wilson",
-     "Izabela Vidovic"
-    ],
-    "criticScore": 6.6,
-    "audienceScore": 8.1,
-    "synopsis": "(Cine,Drama) Un niño de 10 años nacido con una deformidad facial, que le ha obligado a ser operado 27 veces de cirugía, se esfuerza por encajar en su nuevo colegio.\n· País: Canadá, Estados Unidos y Hong Kong\n· Dirección: Stephen Chbosky.\n· Reparto: Julia Roberts, Owen Wilson, Jacob Tremblay, Mandy Patinkin, Kyle Breitkopf, Ty Consiglio.\n· Guion: Stephen Chbosky, Steve Conrad, Jack Thorne.\n· Música: Marcelo Zarvos.\n· Producción: David Hoberman, Todd Lieberman.\n· Productora: Lionsgate, Mandeville Films, Participant Media, Walden Media, Robert Kessel, Jeffrey Harlacker.",
-    "poster": "https://image.tmdb.org/t/p/w500/wowB0C4S5KX5SNbhGMkbZZEOqCR.jpg"
-   },
-   {
-    "time": "22:00",
-    "channel": "Cuatro",
-    "title": "Sound of Freedom",
-    "originalTitle": "Sound of Freedom",
-    "year": 2023,
-    "duration": "131 min",
-    "genre": "Acción",
-    "director": "Alejandro Monteverde",
-    "cast": [
-     "Jim Caviezel",
-     "Mira Sorvino",
-     "Bill Camp",
-     "Gerardo Taracena"
-    ],
-    "criticScore": 3.6,
-    "audienceScore": 7.9,
-    "synopsis": "(Cine,Thriller) Giselle, una exreina de la belleza, le ofrece a Roberto Aguilar, el padre de Rocío y Miguel, que sus hijos participen en un 'casting' de modelos. Él acepta y los lleva a una supuesta sesión de fotos. Sin embargo, cuando regresa a por ellos... no están.\n· País: Estados Unidos y México\n· Dirección: Alejandro Monteverde.\n· Reparto: Jim Caviezel, Mira Sorvino, Bill Camp, Cristal Aparicio, Lucás Ávila, Javier Godino, José Zúñiga.\n· Guion: Rod Barr, Alejandro Monteverde.\n· Música: Javier Navarrete.\n· Producción: Eduardo Verástegui.\n· Productora: Santa Fe Films.",
-    "poster": "https://image.tmdb.org/t/p/w500/aKfNw4vqbI62HAMI04imwAPjC05.jpg"
-   },
-   {
-    "time": "22:00",
-    "channel": "Telecinco",
-    "title": "Vengadores: Endgame",
-    "originalTitle": "Avengers: Endgame",
-    "year": 2019,
-    "duration": "181 min",
-    "genre": "Aventura",
-    "director": "Anthony Russo, Joe Russo",
-    "cast": [
-     "Robert Downey Jr.",
-     "Chris Evans",
-     "Mark Ruffalo",
-     "Chris Hemsworth"
-    ],
-    "criticScore": 7.8,
-    "audienceScore": 8.2,
-    "synopsis": "(Cine,Acción) Tres semanas después de que Thanos hiciera desaparecer a la mitad de la población mundial, Iron Man y Nebula permanecen a la deriva en su nave. A punto de perecer en el espacio, una desconocida superheroína acude en su rescate.\n· País: Estados Unidos\n· Dirección: Anthony Russo, Joe Russo.\n· Reparto: Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, Jeremy Renner, Don Cheadle, Paul Rudd, Brie Larson, Karen Gillan.\n· Guion: Christopher Markus, Stephen McFeely.\n· Música: Alan Silvestri.\n· Producción: Kevin Feige.\n· Productora: Marvel Studios Inc, Walt Disney Pictures.",
-    "poster": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg"
-   },
-   {
-    "time": "22:05",
-    "channel": "Bom Cine",
-    "title": "Yellow Rock",
-    "originalTitle": "Yellow Rock",
-    "year": 2011,
-    "duration": "95 min",
-    "genre": "Western",
-    "director": "Nick Vallelonga",
-    "cast": [
-     "Michael Biehn",
-     "James Russo",
-     "Lenore Andriel",
-     "Michael Spears"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Acción) Un hombre que busca a su hijo desaparecido contrata a un grupo de vaqueros para que le lleven al territorio controlado por los indios Black Paw. Cuando dan con un antiguo cementerio, su codicia los separa y el grupo se enfrenta.\n· País: Estados Unidos\n· Dirección: Nick Vallelonga.\n· Reparto: Lenore Andriel, Michael Spears, Michael Biehn, Eddie Spears, Peter Sherayko, James Russo, Christopher Backus, Clay Wilcox, Brian Gleason, Amy Jennings, Richard Biehn.",
-    "poster": "https://image.tmdb.org/t/p/w500/1e5nLB9nMJA2w0DBTlKHz0WWfHE.jpg"
-   },
-   {
-    "time": "22:05",
-    "channel": "Squirrel",
-    "title": "Soldados de hielo",
-    "originalTitle": "Ice Soldiers",
-    "year": 2013,
-    "duration": "95 min",
-    "genre": "Acción",
-    "director": "Sturla Gunnarsson",
-    "cast": [
-     "Dominic Purcell",
-     "Adam Beach",
-     "Michael Ironside",
-     "Gabriel Hogan"
-    ],
-    "criticScore": null,
-    "audienceScore": 4.9,
-    "synopsis": "Un científico descubre en el norte de Canadá los cuerpos congelados de tres rusos que han sido modificados genéticamente. Una vez descongelados, se da cuenta de que ha desencadenado una amenaza mortal para toda la sociedad y deberá detenerlos como sea...",
-    "poster": "https://image.tmdb.org/t/p/w500/51fjgISzlszt8YkcI4fzs1bj8Rw.jpg"
-   },
-   {
-    "time": "22:20",
-    "channel": "FDF",
-    "title": "Isi & Disi Alto voltaje",
-    "originalTitle": "Isi & Disi: alto voltaje",
-    "year": 2006,
-    "duration": "90 min",
-    "genre": "Aventura",
-    "director": "Miguel Ángel Lamata",
-    "cast": [
-     "Santiago Segura",
-     "Florentino Fernández",
-     "Kira Miró",
-     "El Gran Wyoming"
-    ],
-    "criticScore": null,
-    "audienceScore": 5.1,
-    "synopsis": "Isi y Disi, los 'heavys' más gamberros de Leganés, deciden participar con su grupo \"Ratamuerta\" en un concurso televisivo para ganar los 500.000 euros de premio, que servirán para que no les embarguen \"La kampana del infierno\", el bar del difunto padre de Isi.",
-    "poster": "https://image.tmdb.org/t/p/w500/74beRdQGnkCmzkCt2Tu8g2WnAYZ.jpg"
-   },
-   {
-    "time": "22:28",
-    "channel": "Be Mad",
-    "title": "Desierto rojo",
-    "originalTitle": "Swelter",
-    "year": 2014,
-    "duration": "83 min",
-    "genre": "Acción",
-    "director": "Keith Parmer",
-    "cast": [
-     "Jean-Claude Van Damme",
-     "Alfred Molina",
-     "Catalina Sandino Moreno",
-     "Lennie James"
-    ],
-    "criticScore": null,
-    "audienceScore": 5.0,
-    "synopsis": "(Cine,Acción) Una década después del asalto a un casino en Las Vegas, cuatro de los atracadores viajan a una pequeña localidad en busca del jefe de la banda con el objetivo de recuperar su parte del botín.\n· País: Estados Unidos\n· Dirección: Keith Parmer.\n· Reparto: Richard Whiten, Travis Johns, Vince Lozano, Saginaw Grant, Susan Ruttan, Alan Simpson.\n· Guion: Keith Parmer.\n· Productora: Laura Ivey, Angelo D'Agostino, Maximiliano Czertok, Nat McCormick, Don Simpson, Brian O'Shea.",
-    "poster": "https://image.tmdb.org/t/p/w500/l5uz9zk9LEW8ddcHPUIj6BZlmlh.jpg"
-   },
-   {
-    "time": "22:35",
-    "channel": "Trece",
-    "title": ", en busca de la libertad · Harriet",
-    "originalTitle": ", en busca de la libertad · Harriet",
-    "year": null,
-    "duration": "105 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Drama) Harriet Tubman, la luchadora por la libertad estadounidense, se aventura en una peligrosa misión para liberar a cientos de esclavos tras huir.\n· País: China y Estados Unidos\n· Dirección: Kasi Lemmons.\n· Reparto: Cynthia Erivo, Leslie Odom Jr., Janelle Monáe, Joe Alwyn, Clarke Peters, Vanessa Bell Calloway.\n· Guion: Gregory Allen Howard, Kasi Lemmons.\n· Música: Terence Blanchard.\n· Producción: Daniela Taplin Lundberg, Debra Martin Chase, Gregory Allen Howard.\n· Productora: Perfect World Pictures, Martin Chase Productions, Stay Gold Features, New Balloon.",
-    "poster": ""
-   },
-   {
-    "time": "22:35",
-    "channel": "Trece",
-    "title": "Harriet, en busca de la libertad",
-    "originalTitle": "Harriet",
-    "year": 2019,
-    "duration": "125 min",
-    "genre": "Drama",
-    "director": "Kasi Lemmons",
-    "cast": [
-     "Cynthia Erivo",
-     "Leslie Odom Jr.",
-     "Janelle Monáe",
-     "Clarke Peters"
-    ],
-    "criticScore": 6.6,
-    "audienceScore": 7.3,
-    "synopsis": "Harriet Tubman, la luchadora por la libertad estadounidense, se aventura en una peligrosa misión para liberar a cientos de esclavos tras huir.",
-    "poster": "https://image.tmdb.org/t/p/w500/mS6LJ9Mc9dDQg1UP6BcrsgCvIp6.jpg"
-   },
-   {
-    "time": "23:00",
-    "channel": "DMAX",
-    "title": "Tres reyes",
-    "originalTitle": "Three Kings",
-    "year": 1999,
-    "duration": "114 min",
-    "genre": "Acción",
-    "director": "David O. Russell",
-    "cast": [
-     "George Clooney",
-     "Mark Wahlberg",
-     "Ice Cube",
-     "Spike Jonze"
-    ],
-    "criticScore": 8.2,
-    "audienceScore": 6.7,
-    "synopsis": "(Cine,Aventuras) Marzo de 1991, desierto iraquí. Tras el alto al fuego, unos soldados de las Fuerzas Especiales estadounidenses deciden robar el oro de Sadam.\n· País: Australia y Estados Unidos\n· Dirección: David O. Russell, David O.Russell.\n· Reparto: George Clooney, Mark Wahlberg, Ice Cube, Spike Jonze, Cliff Curtis, Nora Dunn, Saïd Taghmaoui, Jamie Kennedy, Mykelti Williamson.\n· Guion: David O. Russell, John Ridley.\n· Música: Carter Burwell.\n· Producción: Charles Roven, Paul Junger Witt, Edward McDonnell.\n· Productora: Warner Bros, Village Roadshow Pictures, Atlas Entertainment, Warner Bros. Pictures, Coast Ridge.",
-    "poster": "https://image.tmdb.org/t/p/w500/bGEsaXcVgn9AzW93xPybJcpDjEU.jpg"
-   },
-   {
-    "time": "23:39",
-    "channel": "Bom Cine",
-    "title": "Os declaro marido y marido",
-    "originalTitle": "I Now Pronounce You Chuck & Larry",
-    "year": 2007,
-    "duration": "115 min",
-    "genre": "Comedia",
-    "director": "Dennis Dugan",
-    "cast": [
-     "Adam Sandler",
-     "Kevin James",
-     "Jessica Biel",
-     "Dan Aykroyd"
-    ],
-    "criticScore": 3.7,
-    "audienceScore": 6.1,
-    "synopsis": "(Cine,Comedia) El casanova Chuck y el viudo padre de familia Larry son dos bomberos que deciden presentar una solicitud de matrimonio gay para cobrar las ayudas económicas del Estado en una sociedad que no siempre se enorgullece de ellos.\n· País: Estados Unidos\n· Dirección: Dennis Dugan.\n· Reparto: Dan Aykroyd, Adam Sandler, Jessica Biel, Kevin James, Ving Rhames, Steve Buscemi, Nicholas Turturro, Nick Swardson.\n· Música: Rupert Gregson-Williams.\n· Producción: Adam Sandler, Jack Giarraputo, Tom Shadyac, Michael Bostick.",
-    "poster": "https://image.tmdb.org/t/p/w500/jFb9o09UgJ6RZUf8cx8zxNzIgG6.jpg"
-   },
-   {
-    "time": "23:40",
-    "channel": "Neox",
-    "title": "Un pequeño favor",
-    "originalTitle": "A Simple Favor",
-    "year": 2018,
-    "duration": "117 min",
-    "genre": "Suspense",
-    "director": "Paul Feig",
-    "cast": [
-     "Anna Kendrick",
-     "Blake Lively",
-     "Henry Golding",
-     "Rupert Friend"
-    ],
-    "criticScore": 6.7,
-    "audienceScore": 6.6,
-    "synopsis": "(Cine,Comedia) Stephanie es una joven madre bloguera de una ciudad pequeña cuya mejor amiga, la sofisticada Emily, desaparece un día repentinamente. Stephanie y el marido de Emily, Sean, unirán fuerzas para encontrarla.\n· País: Canadá y Estados Unidos\n· Dirección: Paul Feig.\n· Reparto: Anna Kendrick, Blake Lively, Henry Golding, Andrew Rannells, Glenda Braganza, Joshua Satine, Ian Ho, Linda Cardellini, Eric Johnson, Rupert Friend, Sarah Baker, Zach Smadu, Kelly McCormack.\n· Guion: Jessica Sharzer.\n· Música: Theodore Shapiro.\n· Producción: Paul Feig.\n· Productora: BRON Studios, Feigco Entertainment, Creative Wealth Media Finance.",
-    "poster": "https://image.tmdb.org/t/p/w500/kBNMPKuVnsyLwUIE9fyOEQULBv6.jpg"
-   },
-   {
-    "time": "23:44",
-    "channel": "Squirrel",
-    "title": "Sniper: Misión secreta",
-    "originalTitle": "Sniper: Misión secreta",
-    "year": null,
-    "duration": "96 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "Un novato de la CIA, un curtido veterano y un asesino emprenden una misión por su cuenta para acabar con un agente federal corrupto que dirige una red de tráfico de personas.",
-    "poster": ""
-   }
-  ],
   "2026-12-13": [
-   {
-    "time": "00:00",
-    "channel": "La 2",
-    "title": "Clara Campoamor, la mujer olvidada",
-    "originalTitle": "Clara Campoamor, la mujer olvidada",
-    "year": 2011,
-    "duration": "90 min",
-    "genre": "Drama",
-    "director": "Laura Mañá",
-    "cast": [
-     "Elvira Mínguez",
-     "Antonio de la Torre",
-     "Mónica López",
-     "Joan Carreras"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine para televisión,Cine TV histórico) En los días posteriores a la proclamación de la II República, la famosa política española lucha por conseguir aprobar la ley del voto femenino. Lo consiguió y desde entonces se ha convertido en referente de quienes luchan por la igualdad de la mujer.\n· País: España\n· Dirección: Laura Mañá.\n· Reparto: Elvira Mínguez, Antonio de la Torre, Mónica López, Alfonso Bayard, Xavi Soler, Patricia Santos, Pep Sais, Òscar Rabadan, Mireia Pàmies, Xavier Pujolràs, Carlos Olalla, Montserrat Carulla, Roger Casamajor, Jordi Sánchez.\n· Guion: Yolanda García Serrano, Rafa Russo, Pep Torrens.\n· Música: Xavier Capellas.\n· Producción: Miriam Porté.\n· Productora: Departamento de Cultura del Gobierno Vasco, Instituto de Crédito Oficial (ICO), Distinto Films, Televisión Española (TVE), Televisió de Catalunya (TV3).",
-    "poster": "https://image.tmdb.org/t/p/w500/qnugPyNqppVk9mJmzN3BXSnU6wO.jpg"
-   },
-   {
-    "time": "00:14",
-    "channel": "Be Mad",
-    "title": "Red de mentiras",
-    "originalTitle": "Body of Lies",
-    "year": 2008,
-    "duration": "128 min",
-    "genre": "Acción",
-    "director": "Ridley Scott",
-    "cast": [
-     "Leonardo DiCaprio",
-     "Russell Crowe",
-     "گلشیفته فراهانی",
-     "Mark Strong"
-    ],
-    "criticScore": 5.7,
-    "audienceScore": 6.6,
-    "synopsis": "(Cine,Thriller) Roger Ferris, el mejor espía de EE UU, trabaja en lugares donde una vida vale tanto como la información que proporcione. En las misiones, su seguridad depende de la voz al otro lado de una línea de teléfono segura: la del agente de la CIA Ed Hoffman.\n· País: Estados Unidos y Reino Unido\n· Dirección: Ridley Scott.\n· Reparto: Leonardo DiCaprio, Russell Crowe, Mark Strong, Golshifteh Farahani, Oscar Isaac, Ali Suliman, Alon Aboutboul, Vince Colosimo, Simon McBurney.\n· Guion: William Monahan.\n· Música: Marc Streitenfeld.\n· Producción: Donald De Line, Ridley Scott.\n· Productora: Warner Bros. Pictures, Scott Free Productions, De Line Pictures.",
-    "poster": "https://image.tmdb.org/t/p/w500/aFwMzqKRn8gB0LVaGeENScyIDqb.jpg"
-   },
-   {
-    "time": "00:20",
-    "channel": "Canal Sur",
-    "title": "Falsa identidad",
-    "originalTitle": "Domestic Disturbance",
-    "year": 2001,
-    "duration": "92 min",
-    "genre": "Suspense",
-    "director": "Harold Becker",
-    "cast": [
-     "John Travolta",
-     "Matt O'Leary",
-     "Vince Vaughn",
-     "Teri Polo"
-    ],
-    "criticScore": 2.9,
-    "audienceScore": 5.8,
-    "synopsis": "(Cine,Thriller) Frank está divorciado y tiene un hijo de doce años. Un día éste le cuenta asustado una fabulosa historia sobre su padrastro.\n· País: Estados Unidos\n· Dirección: Harold Becker.\n· Reparto: John Travolta, James Lashly, Rebecca Tilney, Tait Ruppert, Debra Mooney, Vince Vaughn.\n· Guion: Gary Drucker, Lewis Colick, William S. Comanor.\n· Música: Mark Mancina.\n· Producción: Harold Becker, Jonathan D. Krane, Donald De Line.\n· Productora: De Line Pictures, Jonathan Krane Group, Paramount Pictures, Sogedasa.",
-    "poster": "https://image.tmdb.org/t/p/w500/7FASKP67b2uQa3hNJnEaJUQ3sN5.jpg"
-   },
    {
     "time": "00:20",
     "channel": "Trece",
@@ -1271,63 +19,8 @@
     "cast": [],
     "criticScore": null,
     "audienceScore": null,
-    "synopsis": "Programa por determinar...",
+    "synopsis": "",
     "poster": ""
-   },
-   {
-    "time": "00:25",
-    "channel": "Cuatro",
-    "title": "Dos policías rebeldes II · Dos Policías Rebeldes II",
-    "originalTitle": "Dos policías rebeldes II · Dos Policías Rebeldes II",
-    "year": null,
-    "duration": "190 min",
-    "genre": "Cine",
-    "director": "",
-    "cast": [],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "(Cine,Acción) Dos detectives de narcóticos de Miami, Mike Lowrey y Marcus Burnett, son asignados a un equipo de alta tecnología que trata de destapar una trama de fabricación de éxtasis.\n· País: Estados Unidos\n· Dirección: Michael Bay.\n· Reparto: Martin Lawrence, Will Smith, Jordi Mollà, Tim Powell, Gabrielle Union, Rey Hernandez.\n· Guion: Ron Shelton, Jerry Stahl, David Castillo, Dolph Lundgren, Marianne Wibberley, Cormac Wibberley.\n· Música: Trevor Rabin.\n· Producción: Jerry Bruckheimer, Don Simpson.\n· Productora: Columbia Pictures, Mike Stenson, Chad Oman, Barry H. Waldman, Matthew Cohan, Don Ferrarone.",
-    "poster": ""
-   },
-   {
-    "time": "00:25",
-    "channel": "Cuatro",
-    "title": "Dos policías rebeldes II",
-    "originalTitle": "Bad Boys II",
-    "year": 2003,
-    "duration": "150 min",
-    "genre": "Acción",
-    "director": "Michael Bay",
-    "cast": [
-     "Martin Lawrence",
-     "Will Smith",
-     "Jordi Mollà",
-     "Gabrielle Union"
-    ],
-    "criticScore": 3.8,
-    "audienceScore": 6.7,
-    "synopsis": "Dos detectives de narcóticos de Miami, Mike Lowrey y Marcus Burnett, son asignados a un equipo de alta tecnología que trata de destapar una trama de fabricación de éxtasis. Lo que descubren, sin embargo, es una conspiración mortal que involucra a un despiadado señor de la droga, Tapia, que está decidido a tomar el control de la venta de narcóticos en la ciudad matando a cualquiera que se interponga en su camino.",
-    "poster": "https://image.tmdb.org/t/p/w500/qyHDZB87UQF9cu6uuQzhhaKGvuo.jpg"
-   },
-   {
-    "time": "01:20",
-    "channel": "Squirrel",
-    "title": "Juego sucio en Las Vegas",
-    "originalTitle": "Gutshot Straight",
-    "year": 2014,
-    "duration": "89 min",
-    "genre": "Suspense",
-    "director": "Justin Steele",
-    "cast": [
-     "George Eads",
-     "AnnaLynne McCord",
-     "Steven Seagal",
-     "Ted Levine"
-    ],
-    "criticScore": null,
-    "audienceScore": 4.2,
-    "synopsis": "Un jugador de póquer profesional es convencido para introducirse en las grandes partidas de Las Vegas para conseguir dinero rápidamente. No tardará en darse cuenta de que todo forma parte de una compleja y oscura trama que podría costarle la vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/4JinNcDhVEJJmG0rYeZFL3p7SYt.jpg"
    },
    {
     "time": "01:30",
@@ -1346,28 +39,8 @@
     ],
     "criticScore": 3.1,
     "audienceScore": 6.0,
-    "synopsis": "(Cine,Drama,Suspense,Policíaco) Un amigo abogado le presenta a un contador un misterioso club de sexo. Pero en este nuevo mundo, pronto se convierte en el principal sospechoso en un caso de desaparición de una mujer y un robo multimillonario.\n· País: Estados Unidos\n· Dirección: M. Night Shyamalan, Marcel Langenegger.\n· Reparto: Hugh Jackman, Charlotte Rampling, Ewan McGregor, Natasha Henstridge, Michelle Williams, Stephanie Roth Haberle, Andrew Ginsburg, Bruce Altman, Maggie Q.\n· Música: Ramin Djawadi.\n· Producción: Arnold Rifkin, John Palermo, Hugh Jackman, Christopher Eberts, Robbie Brenner.",
+    "synopsis": "(Cine,Drama,Suspense,Policíaco) Un amigo abogado le presenta a un contador un misterioso club de sexo. Pero en este nuevo mundo, pronto se convierte en el principal sospechoso en un caso de desaparición de una mujer y un robo multimillonario.",
     "poster": "https://image.tmdb.org/t/p/w500/bVNiWTPkw9LQYKzXHBbMPPRtF2L.jpg"
-   },
-   {
-    "time": "01:35",
-    "channel": "Neox",
-    "title": "Hombres de élite",
-    "originalTitle": "Life on the Line",
-    "year": 2016,
-    "duration": "97 min",
-    "genre": "Drama",
-    "director": "David Hackl",
-    "cast": [
-     "John Travolta",
-     "Kate Bosworth",
-     "Devon Sawa",
-     "Julie Benz"
-    ],
-    "criticScore": 2.4,
-    "audienceScore": 5.8,
-    "synopsis": "(Cine,Drama) Un equipo de electricistas de alta tensión es alcanzado por una gran tormenta mientras se encuentran reparando un complejo eléctrico. Además uno de ellos, Beau, debe enseñar el oficio al hijo de su mentor que murió hace 16 años.\n· País: Estados Unidos\n· Dirección: David Hackl.\n· Reparto: John Travolta, Kate Bosworth, Devon Sawa, Sharon Stone, Gil Bellows.\n· Guion: Primo Brown, Dylan Scott, Marvin Peart, Peter I Horton.\n· Productora: Marro Films.",
-    "poster": "https://image.tmdb.org/t/p/w500/r2kCUYGvzoEsWKGWGMOoSzOzgex.jpg"
    },
    {
     "time": "02:10",
@@ -1381,28 +54,8 @@
     "cast": [],
     "criticScore": null,
     "audienceScore": null,
-    "synopsis": "Programa por determinar...",
+    "synopsis": "",
     "poster": ""
-   },
-   {
-    "time": "02:43",
-    "channel": "Squirrel",
-    "title": "Resurrección",
-    "originalTitle": "Resurrección",
-    "year": 2016,
-    "duration": "102 min",
-    "genre": "Terror",
-    "director": "Gonzalo Calzada",
-    "cast": [
-     "Patricio Contreras",
-     "Martín Slipak",
-     "Vando Villamil",
-     "Adrián Navarro"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "Esta historia llena de suspense y terroríficas situaciones comienza cuando el detective John Proudhomme y su compañero Andrew Hollinsworth descubren un espeluznante crimen. La víctima yace inmersa en un charco de sangre, con el brazo amputado, y hay un mensaje escrito con sangre en la ventana: \"Ya viene...\". Los dos policías sospechan que este es sólo el principio de una serie de horribles asesinatos, todos ellos con un mismo ritual: amputar una parte del cuerpo. Cada cuerpo que encuentran lleva tatuado una cifra en números romanos. Aterrados descubrirán que el asesino está tratando de reconstruir, miembro a miembro, el cuerpo de Cristo, justo a tiempo para el Domingo de Resurrección.",
-    "poster": "https://image.tmdb.org/t/p/w500/dnegRFomtjicgJPVMP289h3D5uB.jpg"
    },
    {
     "time": "03:06",
@@ -1425,46 +78,6 @@
     "poster": "https://image.tmdb.org/t/p/w500/hzlKGMtXVQmjYdQKLtdUcOlZqZp.jpg"
    },
    {
-    "time": "03:25",
-    "channel": "Be Mad",
-    "title": "Al filo de la medianoche",
-    "originalTitle": "10 to Midnight",
-    "year": 1983,
-    "duration": "101 min",
-    "genre": "Crimen",
-    "director": "J. Lee Thompson",
-    "cast": [
-     "Charles Bronson",
-     "Lisa Eilbacher",
-     "Andrew Stevens",
-     "Geoffrey Lewis"
-    ],
-    "criticScore": 1.2,
-    "audienceScore": 6.2,
-    "synopsis": "(Cine,Acción) Un ciudadano decide atrapar él mismo a un psicópata que está aterrorizando a los alumnos de un colegio.\n· País: Estados Unidos\n· Dirección: J. Lee Thompson.\n· Reparto: Charles Bronson, Lisa Eilbacher, Andrew Stevens, Gene Davis, Geoffrey Lewis, Wilford Brimley, Robert F. Lyons.\n· Guion: William Roberts, J. Lee Thompson.\n· Música: Robert O Ragland.\n· Productora: City Films, The Cannon Group, Cannon Group.",
-    "poster": "https://image.tmdb.org/t/p/w500/yz1Xq1AhRVYe71PNUSlqboEyuaS.jpg"
-   },
-   {
-    "time": "03:30",
-    "channel": "La 2",
-    "title": "Mi única familia",
-    "originalTitle": "Hard Truths",
-    "year": 2024,
-    "duration": "97 min",
-    "genre": "Drama",
-    "director": "Mike Leigh",
-    "cast": [
-     "Marianne Jean-Baptiste",
-     "Michele Austin",
-     "David Webber",
-     "Tuwaine Barrett"
-    ],
-    "criticScore": 8.8,
-    "audienceScore": 6.5,
-    "synopsis": "(Cine,Comedia) Para Pansy la vida es una lucha constante. Llena de dolor físico y mental, su manera de relacionarse con el mundo es a través del enfado y la confrontación: discute con su familia, con su dentista.\n· País: España y Reino Unido\n· Dirección: Mike Leigh.\n· Reparto: Marianne Jean-Baptiste, Syrus Lowe, Jyuddah Jaymes, Khali Best, Naana Agyei-Ampadu, Alice Bailey Johnson, Michele Austin, Jo Martin.\n· Productora: Mark Gooder, Kent Sanderson, Richard Kondal.",
-    "poster": "https://image.tmdb.org/t/p/w500/8TYbZxF49J7ysQrWcOnOec6bmyM.jpg"
-   },
-   {
     "time": "04:00",
     "channel": "Trece",
     "title": "Cine",
@@ -1476,28 +89,8 @@
     "cast": [],
     "criticScore": null,
     "audienceScore": null,
-    "synopsis": "Programa por determinar...",
+    "synopsis": "",
     "poster": ""
-   },
-   {
-    "time": "04:25",
-    "channel": "Squirrel",
-    "title": "Dalí",
-    "originalTitle": "Dalí",
-    "year": 1991,
-    "duration": "106 min",
-    "genre": "Drama",
-    "director": "Antoni Ribas",
-    "cast": [
-     "Lorenzo Quinn",
-     "Sarah Douglas",
-     "Michael Catlin",
-     "Katherine Wallach"
-    ],
-    "criticScore": null,
-    "audienceScore": null,
-    "synopsis": "En 1940, Dalí y Gala llegan a Nueva York por primera vez. Los estadounidenses no conocen todavía al genial artista, pero Dalí no está dispuesto a permanecer en el anonimato por mucho tiempo. Con la ayuda de un periodista empieza a forjarse su fama. En una entrevista, el pintor le habla de la relación con sus padres; de su amistad con otras personalidades de la cultura, como Federico García Lorca, Luis Buñuel, Jean Cocteau, Henry Miller o Pablo Picasso; y de su vida privada, que comparte con su musa Gala.",
-    "poster": "https://image.tmdb.org/t/p/w500/9hLk4XfdAldJ6FwL0BIZfoNEkIL.jpg"
    },
    {
     "time": "04:36",
@@ -1518,26 +111,6 @@
     "audienceScore": null,
     "synopsis": "(Cine,Drama) María, la inteligente y bella hija mestiza de un duque español, es despojada de sus bienes a causa de los celos y las envidias que la rodean.\n· País: España, México\n· Dirección: Eduardo Rossoff.\n· Reparto: Juan Diego Botto, Ana Torrent, Ana Ofelia Murguía, Teresa López Tarín, Demián Bichir, Damián Alcázar, Fernando Torre Laphame, Gabriela Canudas, Carlos Arau Arau, Tere Tarin, Juan Botto.\n· Música: Carles Cases.",
     "poster": "https://image.tmdb.org/t/p/w500/2qcopcaahbXTvu1MhUp4x5TV2I0.jpg"
-   },
-   {
-    "time": "05:08",
-    "channel": "Be Mad",
-    "title": "Superlópez",
-    "originalTitle": "Superlópez",
-    "year": 2018,
-    "duration": "107 min",
-    "genre": "Comedia",
-    "director": "Javier Ruiz Caldera",
-    "cast": [
-     "Dani Rovira",
-     "Alexandra Jiménez",
-     "Julián López",
-     "Maribel Verdú"
-    ],
-    "criticScore": null,
-    "audienceScore": 5.6,
-    "synopsis": "(Cine,Comedia) El planeta Chitón está a punto de caer en las manos de un malvado dirigente. La única esperanza de sus habitantes es el bebé Jo-Con-Él, que es enviado a la Tierra en un cohete que no termina, precisamente, en el lugar que sus padres tenían pensado.\n· País: España\n· Dirección: Javier Ruiz Caldera.\n· Reparto: Dani Rovira, Alexandra Jiménez, Julián López, Maribel Verdú, Pedro Casablanc, Gracia Olayo, Ferran Rañé, Mireia Portas, Gonzalo de Castro.\n· Guion: Borja Cobeaga, Diego San José.\n· Música: Fernando Velázquez.\n· Producción: Álvaro Augustín, Ghislain Barrois, Francisco Ramos.\n· Productora: La Gran Superproducción, Mediaset España, Movistar+, Mogambo, Zeta Cinema.",
-    "poster": "https://image.tmdb.org/t/p/w500/7doCBDNnEITiRg4LPI7wK1jdb4p.jpg"
    },
    {
     "time": "06:09",
@@ -1940,7 +513,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/4RlFouOsOdn1egtnHADcJyI7mht.jpg"
    },
    {
-    "time": "15:35",
+    "time": "15:38",
     "channel": "Cuatro",
     "title": "El corredor del laberinto: La cura mortal",
     "originalTitle": "Maze Runner: The Death Cure",
@@ -2000,7 +573,7 @@
     "title": "El secreto de Emy",
     "originalTitle": "A fleur de peau",
     "year": 2023,
-    "duration": "120 min",
+    "duration": "117 min",
     "genre": "Película de TV",
     "director": "Christian Bonnet",
     "cast": [
@@ -2155,7 +728,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/tLEaz41vKyKY7AgCTGgijLGWzbk.jpg"
    },
    {
-    "time": "18:00",
+    "time": "17:57",
     "channel": "Antena 3",
     "title": "Sentimientos equivocados",
     "originalTitle": "A Lethal Lesson",
@@ -2175,7 +748,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/bg2VKQ0OirUl1M99khSyuSevHRL.jpg"
    },
    {
-    "time": "18:10",
+    "time": "18:14",
     "channel": "Cuatro",
     "title": "Los sustitutos",
     "originalTitle": "Surrogates",
@@ -2270,7 +843,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/gEbcH7OL5IefXGJaUDVDBhE7ONQ.jpg"
    },
    {
-    "time": "19:30",
+    "time": "19:33",
     "channel": "Antena 3",
     "title": "Oscuro deseo",
     "originalTitle": "Dark Desire",
@@ -2673,7 +1246,7 @@
     ],
     "criticScore": 3.3,
     "audienceScore": 5.6,
-    "synopsis": "(Cine,Acción) Un mochilero estadounidense se involucra con un grupo de traficantes de drogas como su conductor, aunque él termina huyendo de sus empleadores a través de la autopista de alta velocidad de Colonia.",
+    "synopsis": "(Cine,Acción) Un mochilero estadounidense se involucra con un grupo de traficantes de drogas como su conductor, aunque él termina huyendo de sus empleadores a través de la autopista de alta velocidad de Colonia.\n· País: Alemania, China, Estados Unidos y Reino Unido\n· Dirección: Eran Creevy.\n· Reparto: Nicholas Hoult, Felicity Jones, Marwan Kenzari, Ben Kingsley, Anthony Hopkins, Joachim Król, Aleksandar Jovanovic, Clemens Schick, Chico Kenzari.\n· Guion: F. Scott Frazier, Eran Creevy.\n· Música: Ilan Eshkeri.\n· Producción: Rory Aitken.\n· Productora: 42, Automatik Entertainment, DMG Entertainment.",
     "poster": "https://image.tmdb.org/t/p/w500/hTWaCclusGbSNCeR1VMXWkQbsEM.jpg"
    },
    {
@@ -2817,6 +1390,26 @@
     "poster": "https://image.tmdb.org/t/p/w500/3dqBQ0x8YFmSewsegd2HrnBeTFX.jpg"
    },
    {
+    "time": "04:55",
+    "channel": "Be Mad",
+    "title": "Luchar o morir",
+    "originalTitle": "Run Hide Fight",
+    "year": 2021,
+    "duration": "109 min",
+    "genre": "Acción",
+    "director": "Kyle Rankin",
+    "cast": [
+     "Isabel May",
+     "Thomas Jane",
+     "Radha Mitchell",
+     "Eli Brown"
+    ],
+    "criticScore": 1.3,
+    "audienceScore": 6.5,
+    "synopsis": "(Cine,Drama) Zoe es una joven adolescente de 17 años a punto de terminar el instituto y graduarse. Pero las cosas dan un giro en su vida cuando, en plena clase, cuatro asaltantes armados sitian su instituto.\n· País: Estados Unidos\n· Dirección: Kyle Rankin.\n· Reparto: James Healy Jr, Corin Nemec, Ashley Wood, Phuong Kubacki, Grady McCardell, Garrett Schenck.\n· Guion: Kyle Rankin.\n· Productora: Dallas Sonnier, Ben Shapiro, David Gilbery, Bobby Campbell, Media Finance Capital, Amanda Presmyk.",
+    "poster": "https://image.tmdb.org/t/p/w500/w611XZfBpHSG9aMEgrPQM1NqRsP.jpg"
+   },
+   {
     "time": "05:55",
     "channel": "Bom Cine",
     "title": "Torremolinos 73",
@@ -2835,6 +1428,66 @@
     "audienceScore": 6.2,
     "synopsis": "(Cine,Comedia) En 1973, un vendedor de enciclopedias y su esposa colaboran en una cinta porno dirigida por un danés.\n· País: Dinamarca, España\n· Dirección: Pablo Berger.\n· Reparto: Javier Cámara, Candela Peña, Juan Diego, Malena Alterio, Fernando Tejero, Mads Mikkelsen, Mariví Bilbao, Nuria González, Ramón Barea, Bjarne Henriksen, Mari-Anne Jespersen, Tom Jacobson, Germán Montañer, Jaime Blanch, Máximo Valverde.\n· Música: Nacho Mastretta.\n· Producción: Tomás Cimadevilla.",
     "poster": "https://image.tmdb.org/t/p/w500/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg"
+   },
+   {
+    "time": "06:34",
+    "channel": "Be Mad",
+    "title": "Enemigos: Ecks contra Sever",
+    "originalTitle": "Ballistic: Ecks vs. Sever",
+    "year": 2002,
+    "duration": "95 min",
+    "genre": "Acción",
+    "director": "Wych Kaosayananda",
+    "cast": [
+     "Antonio Banderas",
+     "Lucy Liu",
+     "Gregg Henry",
+     "Ray Park"
+    ],
+    "criticScore": 1.9,
+    "audienceScore": 4.3,
+    "synopsis": "(Cine,Acción) Dos agentes rivales, inmersos en una mutua persecución a muerte, descubren que están siendo manipulados por un mismo enemigo.\n· País: Alemania y Estados Unidos\n· Dirección: Wych Kaosayananda.\n· Reparto: Antonio Banderas, Lucy Liu, John McConnach, Norm Sherry, Gregg Henry, John DeSantis, Joel Kramer, David Palffy, Josephine Jacob, David Parker, Jim Filippone, Scott Leva, Mike Dopud, Talisa Soto, Miguel Sandoval, Ray Park.\n· Guion: Alan B. McElroy.\n· Música: Don Davis.\n· Producción: Elie Samaha, Wych Kaosayananda, Chris Lee.\n· Productora: Andrew Stevens, Ernst-August Schnieder, Wolfgang Schamburg.",
+    "poster": "https://image.tmdb.org/t/p/w500/liCInSFSWcDxXXDQEXfcn6h9Ctr.jpg"
+   },
+   {
+    "time": "06:48",
+    "channel": "Squirrel",
+    "title": "El balneario de Battle Creek",
+    "originalTitle": "The Road to Wellville",
+    "year": 1994,
+    "duration": "118 min",
+    "genre": "Comedia",
+    "director": "Alan Parker",
+    "cast": [
+     "Anthony Hopkins",
+     "Bridget Fonda",
+     "Matthew Broderick",
+     "John Cusack"
+    ],
+    "criticScore": 4.1,
+    "audienceScore": 5.6,
+    "synopsis": "Encerrados en un balneario donde domina la dieta vegetariana, la abstinencia sexual y las lavativas, los pacientes acaban demostrando tanta excentricidad como el propio médico que los tiene sometidos a sus estrictas normas. Incide en la crítica al culto al cuerpo tan de moda en la sociedad norteamericana actual.",
+    "poster": "https://image.tmdb.org/t/p/w500/lZnzY9jQkw3zr206mwNSngLtLsi.jpg"
+   },
+   {
+    "time": "07:55",
+    "channel": "Be Mad",
+    "title": "La pasajera",
+    "originalTitle": "La pasajera",
+    "year": 2022,
+    "duration": "91 min",
+    "genre": "Terror",
+    "director": "Raúl Cerezo, Fernando González Gómez",
+    "cast": [
+     "Ramiro Blas",
+     "Cecilia Suárez",
+     "Paula Gallego",
+     "Cristina Alcázar"
+    ],
+    "criticScore": 6.9,
+    "audienceScore": 5.8,
+    "synopsis": "(Cine,Terror) Un hombre y tres mujeres viajan en una furgoneta y atropellan, sin quererlo, a una turista que caminaba de noche en una carretera. Deciden llevarla al hospital, pero notan un comportamiento extraño.\n· País: España\n· Dirección: Raúl Cerezo, Fernando González Gómez.\n· Reparto: Paula Gallego, Cristina Alcázar, Yao Yao, Cecilia Suárez, Ramiro Blas.\n· Guion: Luis Sánchez Polack.\n· Productora: S.G. Producciones cinematográficas, La Dalia Films, Eye Slice Pictures, Persons Films.",
+    "poster": "https://image.tmdb.org/t/p/w500/n46rT8fTXesVBXzUwLGkWCHHuIC.jpg"
    },
    {
     "time": "08:53",
@@ -2857,6 +1510,26 @@
     "poster": "https://image.tmdb.org/t/p/w500/1C0oYAeNjIBLuj7CVWz3HTIUdeP.jpg"
    },
    {
+    "time": "09:27",
+    "channel": "Be Mad",
+    "title": "Perros de guerra",
+    "originalTitle": "Perros de Guerra",
+    "year": 2025,
+    "duration": "22 min",
+    "genre": "Acción",
+    "director": "Stefany Gómez",
+    "cast": [
+     "Mariano Medina",
+     "Rodrigo González",
+     "Luis Cochrane",
+     "Kervin Franco"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "(Cine,Acción) Un mercenario busca venganza para obtener justicia y redimir su honor después de que todo su equipo es aniquilado durante una misión final.\n· País: Estados Unidos\n· Dirección: Isaac Florentine.\n· Reparto: Rhona Mitra, Lois Smith, Frank Grillo, Robert Patrick, Nadia Vella, Mark Strange.\n· Guion: Jean Pierre Magro, Jean Magro.\n· Productora: MFC Global Films, Opulence Pictures, Nika Finch, Mark Foligno, Frank DeMartini, Daniel Couts.",
+    "poster": "https://image.tmdb.org/t/p/w500/jbgeXdUl9e5MczLIazx4f1sZCEX.jpg"
+   },
+   {
     "time": "10:30",
     "channel": "Bom Cine",
     "title": "Perseguido en Arizona",
@@ -2875,6 +1548,26 @@
     "audienceScore": null,
     "synopsis": "(Cine,Western) Luego de una serie de crímenes atroces cometidos por un grupo de vaqueros liderado por Stilwell, un rastreador legendario es sacado de su retiro para capturarlo, vivo o muerto.\n· País: Reino Unido, Estados Unidos\n· Dirección: John Guillermin.\n· Reparto: Kris Kristofferson, David Huddleston, Mark Moses, Scott Wilson, John Quade, Leon Rippy, Geoffrey Blake, Don Swayze.\n· Música: Sylvester Levay.\n· Producción: Lance Hool.",
     "poster": "https://image.tmdb.org/t/p/w500/6X9vXLIzzHHJlDU2nC7RTqtqXVW.jpg"
+   },
+   {
+    "time": "10:59",
+    "channel": "Be Mad",
+    "title": "A 47 metros",
+    "originalTitle": "47 Meters Down",
+    "year": 2017,
+    "duration": "87 min",
+    "genre": "Terror",
+    "director": "Johannes Roberts",
+    "cast": [
+     "Mandy Moore",
+     "Claire Holt",
+     "Matthew Modine",
+     "Chris Johnson"
+    ],
+    "criticScore": 5.2,
+    "audienceScore": 5.8,
+    "synopsis": "(Cine,Terror) Durante una inmersión, dos hermanas que están de vacaciones en México se quedan atrapadas en una jaula de avistamiento de tiburones, con el oxígeno agotándose y rodeadas de peligrosos tiburones blancos. Sin ayuda ni encima ni debajo de la superficie.\n· País: Estados Unidos, Reino Unido y República Dominicana\n· Dirección: Johannes Roberts.\n· Reparto: Claire Holt, Mandy Moore, Santiago Segura, Yani Gellman, Matthew Modine, Chris Johnson, Mayra Juarez, Axel Mansilla.\n· Guion: Johannes Roberts, Ernest Riera.\n· Música: Tomandandy.\n· Productora: Tea Shop Productions, Andy Mayson, Wayne Marc Godfrey, Robert Jones, Tea Shop & Film Company, Entertainment Studios Motion Pictures, thefyzz.",
+    "poster": "https://image.tmdb.org/t/p/w500/9XupsXE6vFjR8qvy6WaR46ScrIw.jpg"
    },
    {
     "time": "12:00",
@@ -2977,6 +1670,26 @@
     "poster": "https://image.tmdb.org/t/p/w500/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg"
    },
    {
+    "time": "15:52",
+    "channel": "Squirrel",
+    "title": "Brigada 49",
+    "originalTitle": "Ladder 49",
+    "year": 2004,
+    "duration": "115 min",
+    "genre": "Drama",
+    "director": "Jay Russell",
+    "cast": [
+     "Joaquin Phoenix",
+     "John Travolta",
+     "Jacinda Barrett",
+     "Robert Patrick"
+    ],
+    "criticScore": 4.7,
+    "audienceScore": 6.5,
+    "synopsis": "Aislado de toda ayuda, atrapado en un almacén en llamas, el bombero Jack Morrison lucha por sobrevivir mientras su mentor, el Jefe de bomberos Mike Kennedy, intenta rescatar a su mejor amigo.",
+    "poster": "https://image.tmdb.org/t/p/w500/qhPv5QHEI1Rl8Rphxf93e7wUBEs.jpg"
+   },
+   {
     "time": "17:15",
     "channel": "Trece",
     "title": "Yankee Pasha",
@@ -3017,6 +1730,26 @@
     "poster": "https://image.tmdb.org/t/p/w500/9QC0FjY5OZsU4WqgyHl8ONmEDps.jpg"
    },
    {
+    "time": "17:49",
+    "channel": "Squirrel",
+    "title": "El último golpe",
+    "originalTitle": "Heist",
+    "year": 2001,
+    "duration": "107 min",
+    "genre": "Acción",
+    "director": "David Mamet",
+    "cast": [
+     "Gene Hackman",
+     "Danny DeVito",
+     "Delroy Lindo",
+     "Sam Rockwell"
+    ],
+    "criticScore": 6.6,
+    "audienceScore": 6.3,
+    "synopsis": "Joe Moore tiene una esposa joven y atractiva, varias personas le deben dinero y, además, tiene un trabajo que le encanta: es ladrón. Sin embargo, su vida se ve trastocada cuando una inoportuna cámara de vídeo de seguridad lo filma en plena faena. Su encubridor y comprador de objetos robados, Bergman, se niega a pagarle el dinero que le debe y es probable que su esposa esté engañándolo con el joven lugarteniente de dicho perista.",
+    "poster": "https://image.tmdb.org/t/p/w500/hZbhPOa2PJl1JviQjrJlsHKsgjY.jpg"
+   },
+   {
     "time": "19:00",
     "channel": "Trece",
     "title": "Apache",
@@ -3035,6 +1768,26 @@
     "audienceScore": 6.1,
     "synopsis": "(Cine,Oeste) Massai es un teniente del gran guerrero apache Jerónimo. Aunque su tribu ha firmado los términos de la rendición con los conquistadores blancos, Massai se niega a capitular y escapa de un tren habilitado como cárcel.\n· País: Estados Unidos\n· Dirección: Robert Aldrich.\n· Reparto: Burt Lancaster, Jean Peters, Lonnie Burr, John McIntire, Charles Bronson, Paul Guilfoyle, Dick Rich, Ann Kunde, Rory Mallinson, John Dehner, Walter Sande, Ian MacDonald.\n· Guion: James R Webb, Paul Wellman.\n· Música: David Raksin.\n· Producción: Harold Hecht.\n· Productora: Burt Lancaster, United Artists, Hecht-Lancaster Productions, Linden Productions.",
     "poster": "https://image.tmdb.org/t/p/w500/wUsaLLoUlDlTGLgzI0MtDNLOGJ0.jpg"
+   },
+   {
+    "time": "19:39",
+    "channel": "Squirrel",
+    "title": "Black Hawk derribado",
+    "originalTitle": "Black Hawk Down",
+    "year": 2001,
+    "duration": "145 min",
+    "genre": "Acción",
+    "director": "Ridley Scott",
+    "cast": [
+     "Josh Hartnett",
+     "Ewan McGregor",
+     "Tom Sizemore",
+     "Eric Bana"
+    ],
+    "criticScore": 7.4,
+    "audienceScore": 7.4,
+    "synopsis": "En 1993, un grupo de soldados estadounidenses es enviado a Somalia en una operación de paz de la ONU. Su misión consiste en expulsar a dos oficiales del caudillo somalí Mohamed Farrah Aidid como parte de la estrategia para sofocar la guerra civil y la hambruna que está destrozando el país.",
+    "poster": "https://image.tmdb.org/t/p/w500/5chWdaHyaHWd5KaVxK94lbTDCdC.jpg"
    },
    {
     "time": "22:03",
@@ -3057,6 +1810,26 @@
     "poster": "https://image.tmdb.org/t/p/w500/nBxhSWIrYEGvBabb2uotAgqNcL3.jpg"
    },
    {
+    "time": "22:03",
+    "channel": "Squirrel",
+    "title": "Sniper al límite",
+    "originalTitle": "Sniper: Reloaded",
+    "year": 2011,
+    "duration": "91 min",
+    "genre": "Bélica",
+    "director": "Claudio Fäh",
+    "cast": [
+     "Chad Michael Collins",
+     "Richard Sammel",
+     "Annabel Wright",
+     "Billy Zane"
+    ],
+    "criticScore": null,
+    "audienceScore": 5.8,
+    "synopsis": "Mientras trabaja con las fuerzas especiales de la ONU en la República Democrática del Congo, el sargento de la Marina Brandon Beckett recibe órdenes para rescatar a un agricultor atrapado en mitad de territorio hostil. Cuando él y sus hombres llegan a la granja, un francotirador hiere a Beckett y mata a todos los demás. Con la ayuda del antiguo protegido de su padre, el instructor de francotiradores Richard Miller, Beckett deberá localizar al asesino antes de que vuelva para acabar el trabajo.",
+    "poster": "https://image.tmdb.org/t/p/w500/vtpRfyfTHapfKvrF1CgaXU01YLI.jpg"
+   },
+   {
     "time": "22:30",
     "channel": "DMAX",
     "title": "Superman/Shazam: El regreso de Black Adam",
@@ -3068,7 +1841,7 @@
     "cast": [],
     "criticScore": null,
     "audienceScore": null,
-    "synopsis": "(Cine,Animación) Superman/Shazam: El regreso de Black Adam -.",
+    "synopsis": "(Cine,Animación) Superman/Shazam: El regreso de Black Adam -.\n· País: Estados Unidos\n· Dirección: Joaquim Dos Santos.\n· Reparto: Zach Callison, James Garner.\n· Guion: Michael Jelenic.\n· Productora: Warner Bros. Animation, DC Entertainment.",
     "poster": ""
    },
    {
@@ -3090,6 +1863,21 @@
     "audienceScore": 7.4,
     "synopsis": "(Cine,Comedia) Nestor Patou, un gendarme parisino que sigue la ley al pie de la letra, se enamora de una prostituta del barrio chino de París. Su obsesión es conservarla y hará cualquier cosa para lograrlo.\n· País: Estados Unidos\n· Dirección: Billy Wilder.\n· Reparto: Jack Lemmon, Shirley MacLaine, Lou Jacobi, Bruce Yarnell, David Ahdar, Sheryl Deauville.\n· Guion: Alexandre Breffort, Billy Wilder, I.A.L. Diamond.\n· Música: André Previn.\n· Producción: Billy Wilder, Edward L Alperson, Alexandre Trauner.\n· Productora: The Mirisch Corporation, Alexandre Trauner, Doane Harrison, United Artists, Mirisch Company, Phalanx Productions.",
     "poster": "https://image.tmdb.org/t/p/w500/eNmoe7OpmfRgtbtVfcagocJ8lRC.jpg"
+   },
+   {
+    "time": "22:55",
+    "channel": "FDF",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "137 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "",
+    "poster": ""
    },
    {
     "time": "23:00",
@@ -3130,6 +1918,26 @@
     "audienceScore": 5.7,
     "synopsis": "(Cine,Suspense) Su argumento de desarrolla en Marruecos, lugar en el que una esposa planeará asesinar a su marido con la ayuda de su amante, plan que se complicará cuando estos dos últimos tienen un accidente de coche en una carretera desierta.\n· País: Francia\n· Dirección: David Marconi.\n· Reparto: Frank Grillo, Roschdy Zem, Marie-Josée Croze, Moussa Maaskri, Carlos Leal, Jaimie Alexander, Charlie Bewley, Affif Ben Badra.",
     "poster": "https://image.tmdb.org/t/p/w500/uI1mZlDzEWm8vLEyB6zV2un0x25.jpg"
+   },
+   {
+    "time": "23:38",
+    "channel": "Squirrel",
+    "title": "Elephant White",
+    "originalTitle": "Elephant White",
+    "year": 2011,
+    "duration": "95 min",
+    "genre": "Acción",
+    "director": "ปรัชญา ปิ่นแก้ว",
+    "cast": [
+     "Kevin Bacon",
+     "Djimon Hounsou",
+     "วีรประวัติ วงศ์พัวพันธ์",
+     "สุธีรัชย์ ชาญนุกูล"
+    ],
+    "criticScore": null,
+    "audienceScore": 5.0,
+    "synopsis": "El asesino Curtie Church es contratado por un hombre de negocios para matar a los miembros de la banda que drogó, prostituyó y asesinó a su hija. Para ello, Church contará con la ayuda de un extravagante traficante de armas inglés y de una misteriosa joven asiática.",
+    "poster": "https://image.tmdb.org/t/p/w500/hqriJWWisRhm5XapyuB40D1jqqA.jpg"
    },
    {
     "time": "23:45",
@@ -3189,6 +1997,26 @@
     "poster": ""
    },
    {
+    "time": "00:55",
+    "channel": "La 2",
+    "title": "El mayordomo",
+    "originalTitle": "The Butler",
+    "year": 2013,
+    "duration": "132 min",
+    "genre": "Drama",
+    "director": "Lee Daniels",
+    "cast": [
+     "Forest Whitaker",
+     "Oprah Winfrey",
+     "David Oyelowo",
+     "John Cusack"
+    ],
+    "criticScore": 6.5,
+    "audienceScore": 7.3,
+    "synopsis": "Cecil Gaines es un joven que trata de escapar de la segregación racial del Sur de Estados Unidos en busca de una vida mejor. A lo largo de su arduo viaje a la madurez, Cecil adquiere habilidades inestimables que le permiten acceder a una oportunidad única en la vida: un trabajo como mayordomo en la Casa Blanca. Allí, Cecil se convierte en testigo directo de la historia y del funcionamiento interno del Despacho Oval, mientras se gesta el movimiento por los derechos civiles, se producen los asesinatos de John F. Kennedy y Martin Luther King, comienza la Guerra de Vietnam y estalla el escándalo del Watergate. Sin embargo, la dedicación de Cecil a su trabajo comienza a distanciarlo de su esposa Gloria y crea conflictos con su hijo Louis.",
+    "poster": "https://image.tmdb.org/t/p/w500/5kQosoZJ7R5MgG5hEgnKvageoJW.jpg"
+   },
+   {
     "time": "01:00",
     "channel": "DMAX",
     "title": "Soy leyenda",
@@ -3207,6 +2035,26 @@
     "audienceScore": 7.2,
     "synopsis": "(Cine,Ciencia ficción) Robert Neville es un brillante científico, que, sin embargo, no ha podido impedir la expansión de un incurable virus creado por el hombre. Neville, inexplicablemente inmune al contagio, es el último superviviente humano de la ciudad de Nueva York.\n· País: Estados Unidos y Reino Unido\n· Dirección: Francis Lawrence.\n· Reparto: Will Smith, Alice Braga, Salli Richardson, Willow Smith, Dash Mihok, Charlie Tahan.\n· Guion: Mark Protosevich, Akiva Goldsman.\n· Música: James Newton Howard.\n· Producción: Akiva Goldsman, David Heyman, James Lassiter, Neal H. Moritz.\n· Productora: Warner Bros. Pictures, Village Roadshow Pictures, 3 Arts Entertainment, Heyday Films, Overbrook Entertainment.",
     "poster": "https://image.tmdb.org/t/p/w500/pO1SrJgf5BumqcIRkYviSGIFdmX.jpg"
+   },
+   {
+    "time": "01:05",
+    "channel": "Squirrel",
+    "title": "American Justice",
+    "originalTitle": "American Justice",
+    "year": 2015,
+    "duration": "85 min",
+    "genre": "Acción",
+    "director": "Demetrius Navarro",
+    "cast": [
+     "Tommy Lister Jr.",
+     "John Schneider",
+     "James Russo",
+     "Vida Guerra"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Un policía de Los Ángeles suspendido del cuerpo por sus métodos cuando lucha contra el crimen, viaja a una ciudad fronteriza de Texas, donde se enfrenta a la justicia.",
+    "poster": "https://image.tmdb.org/t/p/w500/1IM5IjXGqGMvtL170viGpwyA7ix.jpg"
    },
    {
     "time": "01:14",
@@ -3242,6 +2090,26 @@
     "audienceScore": null,
     "synopsis": "(Documentales,Documental cine) Documental que retrata el salto de John Wick desde una producción independiente llena de apuros hasta convertirse en un fenómeno mundial del cine de acción.",
     "poster": ""
+   },
+   {
+    "time": "02:29",
+    "channel": "Squirrel",
+    "title": "Corazón de amante, manos de asesino",
+    "originalTitle": "Dangerous Touch",
+    "year": 1995,
+    "duration": "101 min",
+    "genre": "Suspense",
+    "director": "Lou Diamond Phillips",
+    "cast": [
+     "Kate Vernon",
+     "Lou Diamond Phillips",
+     "Max Gail",
+     "Adam Roarke"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Una atractiva psicóloga vive inmersa en una complicada red de chantaje y asesinatos.",
+    "poster": "https://image.tmdb.org/t/p/w500/ffz93TvSA02QumNvn2kysJw3UyO.jpg"
    },
    {
     "time": "02:39",
@@ -3282,6 +2150,26 @@
     "audienceScore": null,
     "synopsis": "(Cine,Drama romántico) Gwen está en su último año del instituto. Su madre acaba de morir. En medio del curso, llega Jean-Luc, un parisino sofisticado, culto y magnético. Intrigada por su personalidad poética, Gwen no puede evitar sentirse atraída por él.\n· País: España y Francia\n· Dirección: Jaime Rosales.\n· Reparto: Aminthe Audiard, Samuel Kircher, Mélanie Thierry, Àlex Brendemühl, Karine Ghobril, Colette Dopffer, Asma Hasan, Lissandro De Freitas De Carvalho, Théodore Dopffer, Jeanne Basset, Quentin Calvez, Elsa Jaffre.\n· Guion: Jaime Rosales, Samuel Doux, Fanny Burdino, Delphine Gleize.\n· Música: Leonor Rosales March.\n· Producción: Jérôme Dopffer, Jaime Rosales.\n· Productora: Fresdeval Films, Les Productions Balthazar, Ciné+ OCS, Michel Klein, Bárbara Díez.",
     "poster": "https://image.tmdb.org/t/p/w500/oIq3RueKqkS7g1AkeHgAMRd18Y9.jpg"
+   },
+   {
+    "time": "04:07",
+    "channel": "Squirrel",
+    "title": "Butterfly Man",
+    "originalTitle": "Butterfly Man",
+    "year": 2002,
+    "duration": "92 min",
+    "genre": "Romance",
+    "director": "Kaprice Kea",
+    "cast": [
+     "นภคปภา นาคประสิทธิ์",
+     "Francis Magee",
+     "Abigail Good",
+     "Kirsty Mitchell"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Adam, un joven inglés amante de los viajes, visita una exótica isla de Tailandia donde conoce a su gran amor, una hermosa mujer llamada Em. Los problemas llegaran cuando una importante red de prostitución internacional se fije también en la belleza de la joven.",
+    "poster": "https://image.tmdb.org/t/p/w500/wI8eFPz9x7UHl52I6azkyEbaOE4.jpg"
    },
    {
     "time": "04:10",
@@ -4145,6 +3033,438 @@
     "audienceScore": 6.1,
     "synopsis": "(Cine,Oeste) Massai es un teniente del gran guerrero apache Jerónimo. Aunque su tribu ha firmado los términos de la rendición con los conquistadores blancos, Massai se niega a capitular y escapa de un tren habilitado como cárcel.\n· País: Estados Unidos\n· Dirección: Robert Aldrich.\n· Reparto: Burt Lancaster, Jean Peters, Lonnie Burr, John McIntire, Charles Bronson, Paul Guilfoyle, Dick Rich, Ann Kunde, Rory Mallinson, John Dehner, Walter Sande, Ian MacDonald.\n· Guion: James R Webb, Paul Wellman.\n· Música: David Raksin.\n· Producción: Harold Hecht.\n· Productora: Burt Lancaster, United Artists, Hecht-Lancaster Productions, Linden Productions.",
     "poster": "https://image.tmdb.org/t/p/w500/wUsaLLoUlDlTGLgzI0MtDNLOGJ0.jpg"
+   },
+   {
+    "time": "09:20",
+    "channel": "Trece",
+    "title": "La leyenda de Silver Brumby",
+    "originalTitle": "The Silver Brumby",
+    "year": 1993,
+    "duration": "91 min",
+    "genre": "Familia",
+    "director": "John Tatoulis",
+    "cast": [
+     "Russell Crowe",
+     "Caroline Goodall",
+     "Amiel Daemion",
+     "Johnny Raaen"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "(Cine,Drama) La leyenda de Silver Brumby -.\n· País: Australia\n· Dirección: John Tatoulis.\n· Reparto: Amiel Daemion, Johnny Raaen, Buddy Tyson, Russell Crowe, Caroline Goodall.\n· Guion: Elyne Mitchell, Jon Stephens.\n· Música: Tassos Ioannides.\n· Productora: Australian Film Finance Corporation (AFFC), Film Victoria, Media World Features.",
+    "poster": "https://image.tmdb.org/t/p/w500/uw5Cy8I0pbwg2dPFza1FAnXKyB3.jpg"
+   },
+   {
+    "time": "12:30",
+    "channel": "Trece",
+    "title": "Top Dog: El perro sargento",
+    "originalTitle": "Top Dog",
+    "year": 1995,
+    "duration": "86 min",
+    "genre": "Acción",
+    "director": "Aaron Norris",
+    "cast": [
+     "Chuck Norris",
+     "Michele Lamar Richards",
+     "Clyde Kusatsu",
+     "Herta Ware"
+    ],
+    "criticScore": 0.0,
+    "audienceScore": 4.3,
+    "synopsis": "(Cine,Aventuras) Uno de los más duros policías de San Diego debe investigar la muerte de un compañero a manos de un grupo terrorista que amenaza con destruir la paz mundial. Para resolver el caso, Jake cuenta con la ayuda de Reno, un inteligente perro policía.\n· País: Estados Unidos\n· Dirección: Aaron Norris.\n· Reparto: Timothy Bottoms, Chuck Norris, Michele Lamar Richards, Clyde Kusatsu, Francesco Quinn, Erik von Detten, Carmine Caridi, Herta Ware, Kai Wulff, Peter Savard Moore.\n· Guion: Ron Swanson.\n· Música: George S Clinton.\n· Producción: Andy Howard.\n· Productora: Andy Howard, Tanglewood Entertainment Group.",
+    "poster": "https://image.tmdb.org/t/p/w500/csO3e3AXlv2S4sJECBq0DrRRLw3.jpg"
+   },
+   {
+    "time": "14:40",
+    "channel": "Trece",
+    "title": "Decisión crítica",
+    "originalTitle": "Executive Decision",
+    "year": 1996,
+    "duration": "126 min",
+    "genre": "Acción",
+    "director": "Stuart Baird",
+    "cast": [
+     "Kurt Russell",
+     "Steven Seagal",
+     "Halle Berry",
+     "John Leguizamo"
+    ],
+    "criticScore": 6.2,
+    "audienceScore": 6.3,
+    "synopsis": "(Cine,Acción) Para forzar la liberación de su líder, un grupo terrorista ha secuestrado un avión 747 con cuatrocientos pasajeros a bordo.\n· País: Estados Unidos\n· Dirección: Stuart Baird.\n· Reparto: Kurt Russell, Steven Seagal, Chris Evans, Halle Berry, Ingo Neuhaus, John Leguizamo.\n· Guion: Jim Thomas, John Thomas.\n· Música: Jerry Goldsmith.\n· Producción: Joel Silver, John Thomas, Jim Thomas.\n· Productora: Warner Bros, Silver Pictures, Joel Silver, Steve Perry, Spencer Franklin.",
+    "poster": "https://image.tmdb.org/t/p/w500/nbVrvCi8UPTPjdnX3Lm7C4pmXj1.jpg"
+   },
+   {
+    "time": "15:40",
+    "channel": "Cuatro",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "140 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "15:55",
+    "channel": "La 1",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "100 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "16:00",
+    "channel": "Antena 3",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "105 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "17:30",
+    "channel": "Trece",
+    "title": "En tierra peligrosa 2",
+    "originalTitle": "Fire Down Below",
+    "year": 1997,
+    "duration": "104 min",
+    "genre": "Acción",
+    "director": "Félix Alcalá",
+    "cast": [
+     "Steven Seagal",
+     "Marg Helgenberger",
+     "Stephen Lang",
+     "Brad Hunt"
+    ],
+    "criticScore": 4.0,
+    "audienceScore": 5.7,
+    "synopsis": "(Cine,Acción) Jack Taggart investiga un caso de residuos tóxicos que está provocando serias enfermedades a los habitantes de la zona. Las pesquisas le conducen hasta un empresario sin escrúpulos que tiene amenazado al pueblo entero.\n· País: Estados Unidos\n· Dirección: Félix Enríquez Alcalá.\n· Reparto: Robert Ridgely, Petrice Jordan, John Prosky, Gina Mari, Scott L Schwartz, Rick Johnson.\n· Guion: Jeb Stuart, Philip Morton.\n· Música: Nick Glennie-Smith.\n· Producción: Steven Seagal, Julius R. Nasso.\n· Productora: Steven Seagal, Tommy Lee Jones, Warner Bros, William S. Gilmore, Ronald G Smith, Julius R. Nasso.",
+    "poster": "https://image.tmdb.org/t/p/w500/qiwUS5RzU4z3JBKmcBNMo1CqV9w.jpg"
+   },
+   {
+    "time": "17:35",
+    "channel": "La 1",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "110 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "17:45",
+    "channel": "Antena 3",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "95 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "18:00",
+    "channel": "Cuatro",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "120 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "19:20",
+    "channel": "Antena 3",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "100 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "19:20",
+    "channel": "Trece",
+    "title": "Encrucijada de destinos",
+    "originalTitle": "Encrucijada de destinos",
+    "year": null,
+    "duration": "110 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "(Cine para televisión,Cine TV del oeste) Tom Selleck jura proteger a la viuda y el rancho de un amigo muerto en la adaptación de un clásico del western.\n· País: Estados Unidos\n· Dirección: Simon Wincer.\n· Reparto: Gary Busey, Virginia Madsen, Tom Selleck, Mark Harmon, Wilford Brimley, David O'Hara.\n· Guion: Charles Robert Carner, Louis L' Amour.\n· Música: Eric Colvin.\n· Producción: Thomas John Kane, Steven J Brandman.\n· Productora: Tom Selleck, Steven Brandman, Thomas Kane, Turner Network Television (TNT).",
+    "poster": ""
+   },
+   {
+    "time": "19:55",
+    "channel": "La 2",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "95 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "21:10",
+    "channel": "Trece",
+    "title": "Pisando fuerte",
+    "originalTitle": "Walking Tall",
+    "year": 2004,
+    "duration": "86 min",
+    "genre": "Aventura",
+    "director": "Kevin Bray",
+    "cast": [
+     "Dwayne Johnson",
+     "Johnny Knoxville",
+     "Neal McDonough",
+     "Kristen Wilson"
+    ],
+    "criticScore": 4.4,
+    "audienceScore": 6.4,
+    "synopsis": "(Cine,Acción) El sargento Chris Vaughn regresa a su pueblo tras haber pasado ocho años en las Fuerzas Especiales de Estados Unidos. Al llegar, descubre que han cambiado muchas cosas... casi todas para mal.\n· País: Estados Unidos\n· Dirección: Kevin Bray.\n· Reparto: Dwayne Johnson, Johnny Knoxville, Neal McDonough, Kristen Wilson, Ashley Scott, Khleo Thomas.\n· Guion: Jonathan Lemkin, Mort Briskin, Brian Koppelman, Channing Gibson, David Klass, David Levien.\n· Música: Graeme Revell.\n· Producción: Ashok Amritraj, Jim Burke, Lucas Foster, David Hoberman, Paul Schiff.\n· Productora: Mandeville Films, Hyde Park Films, Paul Schiff, Marcienne Friesland, Keith Samples, Vince McMahon.",
+    "poster": "https://image.tmdb.org/t/p/w500/jzkVuvVsyoNfIcu4MEFalZCj2fy.jpg"
+   },
+   {
+    "time": "22:00",
+    "channel": "Cuatro",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "115 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "22:00",
+    "channel": "Telecinco",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "150 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "22:05",
+    "channel": "Neox",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "135 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "22:30",
+    "channel": "Trece",
+    "title": "El especialista",
+    "originalTitle": "The Fall Guy",
+    "year": 2024,
+    "duration": "127 min",
+    "genre": "Acción",
+    "director": "David Leitch",
+    "cast": [
+     "Ryan Gosling",
+     "Emily Blunt",
+     "Aaron Taylor-Johnson",
+     "Hannah Waddingham"
+    ],
+    "criticScore": 7.3,
+    "audienceScore": 6.9,
+    "synopsis": "(Cine,Acción) Una mujer contrata a un exagente de la CIA para vengarse de un capo de la mafia, responsable de la muerte de sus padres.\n· País: Estados Unidos\n· Dirección: Luis Llosa.\n· Reparto: Bud Ekins, Frank A. DeVito III, Juan F Cejas, Marcela Cardona, Jason Clarke, Yamilet Hidalgo.\n· Guion: John Shirley, Alexandra Seros.\n· Música: John Barry.\n· Producción: Jerry Weintraub.\n· Productora: Chuck Binder, Warner Bros. Pictures, Susan Ekins, Steve Barron, Warner Bros.",
+    "poster": "https://image.tmdb.org/t/p/w500/A5LijwDVZsupBTL0qKoagMfUiKR.jpg"
+   },
+   {
+    "time": "23:55",
+    "channel": "Cuatro",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "225 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   }
+  ],
+  "2026-12-20": [
+   {
+    "time": "00:20",
+    "channel": "Neox",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "100 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "00:25",
+    "channel": "Trece",
+    "title": "Asesinos",
+    "originalTitle": "Assassins",
+    "year": 1995,
+    "duration": "132 min",
+    "genre": "Acción",
+    "director": "Richard Donner",
+    "cast": [
+     "Sylvester Stallone",
+     "Antonio Banderas",
+     "Julianne Moore",
+     "Anatoli Davydov"
+    ],
+    "criticScore": 1.6,
+    "audienceScore": 6.5,
+    "synopsis": "(Cine,Acción) Un asesino a sueldo tendrá que emplear todas sus habilidades para enfrentarse a un advenedizo que quiere ser el número uno.\n· País: Estados Unidos y Francia\n· Dirección: Richard Donner.\n· Reparto: Sylvester Stallone, Antonio Banderas, Julianne Moore, Muse Watson.\n· Guion: Lana Wachowski.\n· Productora: Warner Bros.",
+    "poster": "https://image.tmdb.org/t/p/w500/56CjAhLlMwtcITYbS61ql3DbmkW.jpg"
+   },
+   {
+    "time": "00:30",
+    "channel": "Telecinco",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "120 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "00:30",
+    "channel": "Canal Sur",
+    "title": "Gorrión rojo · Red Sparrow",
+    "originalTitle": "Gorrión rojo · Red Sparrow",
+    "year": null,
+    "duration": "285 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "(Cine,Acción) Dominika Egorova, una antigua bailarina rusa, es reclutada a la fuerza por los servicios secretos de su país para formar parte del programa \"Gorrión Rojo\", donde aprenderá el arte del espionaje utilizando métodos de seducción.\n· País: Estados Unidos, Hungría y Reino Unido\n· Dirección: Francis Lawrence.\n· Reparto: Jennifer Lawrence, Joel Edgerton, Matthias Schoenaerts, Charlotte Rampling, Jeremy Irons, Mary-Louise Parker.\n· Guion: Justin Haythe.\n· Música: James Newton Howard.\n· Producción: Peter Chernin, David Ready, Jenno Topping, Steven Zaillian.\n· Productora: Chernin Entertainment, Film Rites, Soundtrack New York.",
+    "poster": ""
+   },
+   {
+    "time": "02:00",
+    "channel": "La 1",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "85 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "02:00",
+    "channel": "Neox",
+    "title": "Cine",
+    "originalTitle": "Cine",
+    "year": null,
+    "duration": "90 min",
+    "genre": "Cine",
+    "director": "",
+    "cast": [],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "Programa por determinar...",
+    "poster": ""
+   },
+   {
+    "time": "02:40",
+    "channel": "Trece",
+    "title": "El virginiano",
+    "originalTitle": "The Virginian",
+    "year": 2000,
+    "duration": "95 min",
+    "genre": "Western",
+    "director": "Bill Pullman",
+    "cast": [
+     "Bill Pullman",
+     "Diane Lane",
+     "John Savage",
+     "Dennis Weaver"
+    ],
+    "criticScore": null,
+    "audienceScore": null,
+    "synopsis": "(Cine,Oeste) Cuando una escritora de la gran ciudad comienza a preguntar sobre las acciones de los ladrones de ganado, \"El Virginiano\" rápidamente defiende la brutal realidad que impera el \"código del Oeste\".\n· País: Canadá y Estados Unidos\n· Dirección: Thomas Makowski.\n· Reparto: Trace Adkins, Brendan Penny, Victoria Pratt, Steve Bacic, Ron Perlman.\n· Guion: Larry Gross, Bob Thielke.\n· Música: Colin Aguiar.\n· Producción: Jack Nasser.\n· Productora: Revelation Media, Turner Network Television (TNT), Nasser Group, North.",
+    "poster": "https://image.tmdb.org/t/p/w500/pvLPGkJsbrJtAIjtlPozCgfpExF.jpg"
    }
   ]
  }
